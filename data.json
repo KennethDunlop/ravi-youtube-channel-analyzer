@@ -1,5 +1,5 @@
 {
-  "version": "1.145",
+  "version": "1.146",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 395,
+    "subscriberCount": 394,
     "videoCount": 239,
-    "channelViews": 114158,
+    "channelViews": 114458,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-11-28T19:00:50.565Z",
+    "lastUpdated": "2026-11-29T07:00:43.723Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -303,6 +303,10 @@
     {
       "date": "2026-11-28",
       "subscriberCount": 395
+    },
+    {
+      "date": "2026-11-29",
+      "subscriberCount": 394
     }
   ],
   "videos": [
@@ -311,8 +315,8 @@
       "title": "Brown & Asian Men on Six Figures: She Went Quiet on Hinge? Send This #shorts",
       "publishedAt": "2026-11-28T17:00:29Z",
       "thumbnail": "thumbs/JWh5GobxBcg.jpg",
-      "views": 29,
-      "likes": 0,
+      "views": 320,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 47
     },
@@ -321,7 +325,7 @@
       "title": "Brown & Asian Men on Six Figures: Stop Trying to Look White #shorts",
       "publishedAt": "2026-11-27T17:00:01Z",
       "thumbnail": "thumbs/zWyxo-isPo0.jpg",
-      "views": 103,
+      "views": 105,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 48
@@ -331,7 +335,7 @@
       "title": "Brown & Asian Men on Six Figures: Same Guy, 5 Years Apart. What Changed? #shorts",
       "publishedAt": "2026-11-26T19:47:24Z",
       "thumbnail": "thumbs/hBpkydZKhM8.jpg",
-      "views": 138,
+      "views": 140,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 45
@@ -351,7 +355,7 @@
       "title": "More Dates Isn't Progress: What Actually Worked for Him #shorts",
       "publishedAt": "2026-11-25T20:30:34Z",
       "thumbnail": "thumbs/q-ArsEw3yYU.jpg",
-      "views": 134,
+      "views": 135,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 39
@@ -361,7 +365,7 @@
       "title": "Brown & Asian Men on Six Figures: Women Don't Want You? Then Explain K-Dramas #shorts",
       "publishedAt": "2026-11-25T17:00:39Z",
       "thumbnail": "thumbs/0F2QshAl1z0.jpg",
-      "views": 82,
+      "views": 83,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 47
@@ -371,7 +375,7 @@
       "title": "3 Dates This Week: What Changed for This Asian Engineer #shorts",
       "publishedAt": "2026-11-24T14:32:32Z",
       "thumbnail": "thumbs/zyDk7o4phCw.jpg",
-      "views": 1110,
+      "views": 1111,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 36
@@ -381,7 +385,7 @@
       "title": "3 Dating Coaches Later: What Finally Worked for an Asian Engineer in New York",
       "publishedAt": "2026-11-24T14:00:09Z",
       "thumbnail": "thumbs/YSf33G4GtCg.jpg",
-      "views": 491,
+      "views": 496,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 1080
@@ -391,7 +395,7 @@
       "title": "Brown & Asian Men on Six Figures: Your Parents Lied to You About Women #shorts",
       "publishedAt": "2026-11-24T08:21:19Z",
       "thumbnail": "thumbs/s90VY8Wwiv8.jpg",
-      "views": 1243,
+      "views": 1244,
       "likes": 15,
       "comments": 1,
       "durationSeconds": 50
@@ -401,7 +405,7 @@
       "title": "Brown & Asian Men: Don't Use This Photo on Hinge #shorts",
       "publishedAt": "2026-11-21T14:34:08Z",
       "thumbnail": "thumbs/XaeICuB35OM.jpg",
-      "views": 522,
+      "views": 523,
       "likes": 2,
       "comments": 1,
       "durationSeconds": 37
@@ -411,7 +415,7 @@
       "title": "Brown Guy's Hinge Profile Review: Only 2 Likes. Here's How We'd Get Him 50",
       "publishedAt": "2026-11-21T12:49:20Z",
       "thumbnail": "thumbs/N8mYqJFZ0Ko.jpg",
-      "views": 542,
+      "views": 546,
       "likes": 6,
       "comments": 1,
       "durationSeconds": 802
@@ -512,7 +516,7 @@
     "title": "3 Dating Coaches Later: What Finally Worked for an Asian Engineer in New York",
     "publishedAt": "2026-11-24T14:00:09Z",
     "thumbnail": "thumbs/YSf33G4GtCg.jpg",
-    "views": 491,
+    "views": 496,
     "likes": 4,
     "comments": 0,
     "durationSeconds": 1080

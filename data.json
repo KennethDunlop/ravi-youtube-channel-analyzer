@@ -1,5 +1,5 @@
 {
-  "version": "1.146",
+  "version": "1.147",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 394,
-    "videoCount": 239,
-    "channelViews": 114458,
+    "videoCount": 240,
+    "channelViews": 114557,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-11-29T07:00:43.723Z",
+    "lastUpdated": "2026-11-29T19:00:45.542Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -311,11 +311,21 @@
   ],
   "videos": [
     {
+      "id": "3wMrEZR0kB8",
+      "title": "Brown & Asian Men on Six Figures: You're Not Too Busy to Date #shorts",
+      "publishedAt": "2026-11-29T17:00:39Z",
+      "thumbnail": "thumbs/3wMrEZR0kB8.jpg",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 51
+    },
+    {
       "id": "JWh5GobxBcg",
       "title": "Brown & Asian Men on Six Figures: She Went Quiet on Hinge? Send This #shorts",
       "publishedAt": "2026-11-28T17:00:29Z",
       "thumbnail": "thumbs/JWh5GobxBcg.jpg",
-      "views": 320,
+      "views": 314,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 47
@@ -325,7 +335,7 @@
       "title": "Brown & Asian Men on Six Figures: Stop Trying to Look White #shorts",
       "publishedAt": "2026-11-27T17:00:01Z",
       "thumbnail": "thumbs/zWyxo-isPo0.jpg",
-      "views": 105,
+      "views": 106,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 48
@@ -365,7 +375,7 @@
       "title": "Brown & Asian Men on Six Figures: Women Don't Want You? Then Explain K-Dramas #shorts",
       "publishedAt": "2026-11-25T17:00:39Z",
       "thumbnail": "thumbs/0F2QshAl1z0.jpg",
-      "views": 83,
+      "views": 84,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 47
@@ -415,7 +425,7 @@
       "title": "Brown Guy's Hinge Profile Review: Only 2 Likes. Here's How We'd Get Him 50",
       "publishedAt": "2026-11-21T12:49:20Z",
       "thumbnail": "thumbs/N8mYqJFZ0Ko.jpg",
-      "views": 546,
+      "views": 547,
       "likes": 6,
       "comments": 1,
       "durationSeconds": 802
@@ -475,7 +485,7 @@
       "title": "Short Brown & Asian Men in NYC: \"Too Short\" For Her? #shorts",
       "publishedAt": "2026-11-13T17:00:25Z",
       "thumbnail": "thumbs/KU8EZsE_z14.jpg",
-      "views": 786,
+      "views": 787,
       "likes": 3,
       "comments": 0,
       "durationSeconds": 53
@@ -495,20 +505,10 @@
       "title": "Brown & Asian men on six figures keep losing her to broke guys #shorts",
       "publishedAt": "2026-11-11T17:25:09Z",
       "thumbnail": "thumbs/CXgnaSlMXjA.jpg",
-      "views": 578,
+      "views": 580,
       "likes": 2,
       "comments": 7,
       "durationSeconds": 67
-    },
-    {
-      "id": "nOfRBkHCr-Q",
-      "title": "Brown & Asian men on six figures get written off as nice guys #shorts",
-      "publishedAt": "2026-11-10T23:00:27Z",
-      "thumbnail": "thumbs/nOfRBkHCr-Q.jpg",
-      "views": 1255,
-      "likes": 5,
-      "comments": 2,
-      "durationSeconds": 49
     }
   ],
   "longform": {
@@ -637,7 +637,7 @@
       "title": "How He Became Sexually Attractive Without “Trying Harder” (CLIENT CASE STUDY)",
       "publishedAt": "2025-11-25T02:11:11Z",
       "thumbnail": "thumbs/Fv3GLdEAAgc.jpg",
-      "views": 1459,
+      "views": 1460,
       "likes": 24,
       "comments": 3,
       "durationSeconds": 710
@@ -717,7 +717,7 @@
       "title": "Brown Men FAIL At Online Dating (Unless They Know THIS)",
       "publishedAt": "2026-09-30T13:34:17Z",
       "thumbnail": "thumbs/ndl-uB8zoRs.jpg",
-      "views": 1324,
+      "views": 1326,
       "likes": 16,
       "comments": 0,
       "durationSeconds": 43
@@ -839,6 +839,7 @@
     "TgfZjfRDPBY",
     "hBpkydZKhM8",
     "zWyxo-isPo0",
-    "JWh5GobxBcg"
+    "JWh5GobxBcg",
+    "3wMrEZR0kB8"
   ]
 }

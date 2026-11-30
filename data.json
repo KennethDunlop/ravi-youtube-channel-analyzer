@@ -1,5 +1,5 @@
 {
-  "version": "1.148",
+  "version": "1.149",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 394,
-    "videoCount": 240,
-    "channelViews": 114647,
+    "videoCount": 242,
+    "channelViews": 114677,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-11-30T07:00:58.150Z",
+    "lastUpdated": "2026-11-30T19:01:02.051Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -315,11 +315,31 @@
   ],
   "videos": [
     {
+      "id": "RTVZXZmRYvU",
+      "title": "\"I'd Never Date an Indian Guy.\" I Believed Her for 14 Years #shorts",
+      "publishedAt": "2026-11-30T17:00:14Z",
+      "thumbnail": "thumbs/RTVZXZmRYvU.jpg",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 41
+    },
+    {
+      "id": "vPKCmqNqEZM",
+      "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
+      "publishedAt": "2026-11-30T16:05:39Z",
+      "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
+      "views": 4,
+      "likes": 1,
+      "comments": 0,
+      "durationSeconds": 609
+    },
+    {
       "id": "3wMrEZR0kB8",
       "title": "Brown & Asian Men on Six Figures: You're Not Too Busy to Date #shorts",
       "publishedAt": "2026-11-29T17:00:39Z",
       "thumbnail": "thumbs/3wMrEZR0kB8.jpg",
-      "views": 57,
+      "views": 59,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 51
@@ -329,7 +349,7 @@
       "title": "Brown & Asian Men on Six Figures: She Went Quiet on Hinge? Send This #shorts",
       "publishedAt": "2026-11-28T17:00:29Z",
       "thumbnail": "thumbs/JWh5GobxBcg.jpg",
-      "views": 328,
+      "views": 329,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 47
@@ -339,7 +359,7 @@
       "title": "Brown & Asian Men on Six Figures: Stop Trying to Look White #shorts",
       "publishedAt": "2026-11-27T17:00:01Z",
       "thumbnail": "thumbs/zWyxo-isPo0.jpg",
-      "views": 110,
+      "views": 111,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 48
@@ -399,7 +419,7 @@
       "title": "3 Dating Coaches Later: What Finally Worked for an Asian Engineer in New York",
       "publishedAt": "2026-11-24T14:00:09Z",
       "thumbnail": "thumbs/YSf33G4GtCg.jpg",
-      "views": 501,
+      "views": 506,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 1080
@@ -419,7 +439,7 @@
       "title": "Brown & Asian Men: Don't Use This Photo on Hinge #shorts",
       "publishedAt": "2026-11-21T14:34:08Z",
       "thumbnail": "thumbs/XaeICuB35OM.jpg",
-      "views": 525,
+      "views": 526,
       "likes": 2,
       "comments": 1,
       "durationSeconds": 37
@@ -479,7 +499,7 @@
       "title": "Brown & Asian Men Dating in NYC: Rich and Alone #shorts",
       "publishedAt": "2026-11-13T23:00:35Z",
       "thumbnail": "thumbs/4uVmLb3BRyc.jpg",
-      "views": 336,
+      "views": 337,
       "likes": 4,
       "comments": 2,
       "durationSeconds": 57
@@ -493,37 +513,17 @@
       "likes": 3,
       "comments": 0,
       "durationSeconds": 53
-    },
-    {
-      "id": "yDAEkPQSU3k",
-      "title": "Brown & Asian men on six figures will never marry their dream girl #shorts",
-      "publishedAt": "2026-11-11T23:00:29Z",
-      "thumbnail": "thumbs/yDAEkPQSU3k.jpg",
-      "views": 1138,
-      "likes": 7,
-      "comments": 0,
-      "durationSeconds": 65
-    },
-    {
-      "id": "CXgnaSlMXjA",
-      "title": "Brown & Asian men on six figures keep losing her to broke guys #shorts",
-      "publishedAt": "2026-11-11T17:25:09Z",
-      "thumbnail": "thumbs/CXgnaSlMXjA.jpg",
-      "views": 580,
-      "likes": 2,
-      "comments": 7,
-      "durationSeconds": 67
     }
   ],
   "longform": {
-    "id": "YSf33G4GtCg",
-    "title": "3 Dating Coaches Later: What Finally Worked for an Asian Engineer in New York",
-    "publishedAt": "2026-11-24T14:00:09Z",
-    "thumbnail": "thumbs/YSf33G4GtCg.jpg",
-    "views": 501,
-    "likes": 4,
+    "id": "vPKCmqNqEZM",
+    "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
+    "publishedAt": "2026-11-30T16:05:39Z",
+    "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
+    "views": 4,
+    "likes": 1,
     "comments": 0,
-    "durationSeconds": 1080
+    "durationSeconds": 609
   },
   "popularVideos": [
     {
@@ -844,6 +844,8 @@
     "hBpkydZKhM8",
     "zWyxo-isPo0",
     "JWh5GobxBcg",
-    "3wMrEZR0kB8"
+    "3wMrEZR0kB8",
+    "RTVZXZmRYvU",
+    "vPKCmqNqEZM"
   ]
 }

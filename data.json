@@ -1,5 +1,5 @@
 {
-  "version": "1.152",
+  "version": "1.153",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 399,
-    "videoCount": 244,
-    "channelViews": 117275,
+    "subscriberCount": 417,
+    "videoCount": 245,
+    "channelViews": 118460,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-02T07:01:02.313Z",
+    "lastUpdated": "2026-12-03T07:00:45.983Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -319,15 +319,29 @@
     {
       "date": "2026-12-02",
       "subscriberCount": 399
+    },
+    {
+      "date": "2026-12-03",
+      "subscriberCount": 417
     }
   ],
   "videos": [
+    {
+      "id": "geqeLKzhQaU",
+      "title": "1,000 Approaches. Almost Nothing. Then 6 Women in 54 Nights #shorts",
+      "publishedAt": "2026-12-02T17:00:33Z",
+      "thumbnail": "thumbs/geqeLKzhQaU.jpg",
+      "views": 116,
+      "likes": 0,
+      "comments": 1,
+      "durationSeconds": 38
+    },
     {
       "id": "wpqfSMB036s",
       "title": "I Paid for New Photos for 6 Months. One Match. #shorts",
       "publishedAt": "2026-12-01T17:00:35Z",
       "thumbnail": "thumbs/wpqfSMB036s.jpg",
-      "views": 57,
+      "views": 69,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 39
@@ -337,8 +351,8 @@
       "title": "He Lost 70% of Women After the First Text. Now He's Married in Korea.",
       "publishedAt": "2026-12-01T16:00:18Z",
       "thumbnail": "thumbs/fRNz854BFjg.jpg",
-      "views": 70,
-      "likes": 2,
+      "views": 172,
+      "likes": 3,
       "comments": 0,
       "durationSeconds": 515
     },
@@ -347,7 +361,7 @@
       "title": "\"I'd Never Date an Indian Guy.\" I Believed Her for 14 Years #shorts",
       "publishedAt": "2026-11-30T17:00:14Z",
       "thumbnail": "thumbs/RTVZXZmRYvU.jpg",
-      "views": 997,
+      "views": 1022,
       "likes": 4,
       "comments": 1,
       "durationSeconds": 41
@@ -357,9 +371,9 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 1774,
-      "likes": 9,
-      "comments": 16,
+      "views": 4359,
+      "likes": 32,
+      "comments": 23,
       "durationSeconds": 609
     },
     {
@@ -367,7 +381,7 @@
       "title": "Brown & Asian Men on Six Figures: You're Not Too Busy to Date #shorts",
       "publishedAt": "2026-11-29T17:00:39Z",
       "thumbnail": "thumbs/3wMrEZR0kB8.jpg",
-      "views": 71,
+      "views": 73,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 51
@@ -377,7 +391,7 @@
       "title": "Brown & Asian Men on Six Figures: She Went Quiet on Hinge? Send This #shorts",
       "publishedAt": "2026-11-28T17:00:29Z",
       "thumbnail": "thumbs/JWh5GobxBcg.jpg",
-      "views": 328,
+      "views": 332,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 47
@@ -387,7 +401,7 @@
       "title": "Brown & Asian Men on Six Figures: Stop Trying to Look White #shorts",
       "publishedAt": "2026-11-27T17:00:01Z",
       "thumbnail": "thumbs/zWyxo-isPo0.jpg",
-      "views": 112,
+      "views": 115,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 48
@@ -397,7 +411,7 @@
       "title": "Brown & Asian Men on Six Figures: Same Guy, 5 Years Apart. What Changed? #shorts",
       "publishedAt": "2026-11-26T19:47:24Z",
       "thumbnail": "thumbs/hBpkydZKhM8.jpg",
-      "views": 144,
+      "views": 146,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 45
@@ -407,7 +421,7 @@
       "title": "Brown & Asian Men on Six Figures: 3 Signs You're Actually Hot #shorts",
       "publishedAt": "2026-11-26T17:00:12Z",
       "thumbnail": "thumbs/TgfZjfRDPBY.jpg",
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 49
@@ -417,7 +431,7 @@
       "title": "More Dates Isn't Progress: What Actually Worked for Him #shorts",
       "publishedAt": "2026-11-25T20:30:34Z",
       "thumbnail": "thumbs/q-ArsEw3yYU.jpg",
-      "views": 137,
+      "views": 138,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 39
@@ -427,7 +441,7 @@
       "title": "Brown & Asian Men on Six Figures: Women Don't Want You? Then Explain K-Dramas #shorts",
       "publishedAt": "2026-11-25T17:00:39Z",
       "thumbnail": "thumbs/0F2QshAl1z0.jpg",
-      "views": 86,
+      "views": 87,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 47
@@ -437,7 +451,7 @@
       "title": "3 Dates This Week: What Changed for This Asian Engineer #shorts",
       "publishedAt": "2026-11-24T14:32:32Z",
       "thumbnail": "thumbs/zyDk7o4phCw.jpg",
-      "views": 1114,
+      "views": 1116,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 36
@@ -447,7 +461,7 @@
       "title": "3 Dating Coaches Later: What Finally Worked for an Asian Engineer in New York",
       "publishedAt": "2026-11-24T14:00:09Z",
       "thumbnail": "thumbs/YSf33G4GtCg.jpg",
-      "views": 516,
+      "views": 521,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 1080
@@ -457,7 +471,7 @@
       "title": "Brown & Asian Men on Six Figures: Your Parents Lied to You About Women #shorts",
       "publishedAt": "2026-11-24T08:21:19Z",
       "thumbnail": "thumbs/s90VY8Wwiv8.jpg",
-      "views": 1246,
+      "views": 1247,
       "likes": 15,
       "comments": 1,
       "durationSeconds": 50
@@ -467,7 +481,7 @@
       "title": "Brown & Asian Men: Don't Use This Photo on Hinge #shorts",
       "publishedAt": "2026-11-21T14:34:08Z",
       "thumbnail": "thumbs/XaeICuB35OM.jpg",
-      "views": 528,
+      "views": 530,
       "likes": 2,
       "comments": 1,
       "durationSeconds": 37
@@ -477,7 +491,7 @@
       "title": "Brown Guy's Hinge Profile Review: Only 2 Likes. Here's How We'd Get Him 50",
       "publishedAt": "2026-11-21T12:49:20Z",
       "thumbnail": "thumbs/N8mYqJFZ0Ko.jpg",
-      "views": 562,
+      "views": 569,
       "likes": 6,
       "comments": 1,
       "durationSeconds": 802
@@ -487,7 +501,7 @@
       "title": "Brown & Asian Men on Six Figures: We're Never Validated (Build This) #shorts",
       "publishedAt": "2026-11-20T16:50:28Z",
       "thumbnail": "thumbs/uKPZycZcDOE.jpg",
-      "views": 301,
+      "views": 305,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 62
@@ -497,7 +511,7 @@
       "title": "Brown & Asian Men on Six Figures: No Matches on Hinge? It's Your First Photo #shorts",
       "publishedAt": "2026-11-19T19:00:03Z",
       "thumbnail": "thumbs/1zICF2_6u1o.jpg",
-      "views": 1035,
+      "views": 1037,
       "likes": 8,
       "comments": 1,
       "durationSeconds": 59
@@ -507,20 +521,10 @@
       "title": "Brown & Asian Men Dating in NYC: Judged in Seconds #shorts",
       "publishedAt": "2026-11-17T17:00:00Z",
       "thumbnail": "thumbs/GJqGtrZr-jg.jpg",
-      "views": 356,
+      "views": 357,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 53
-    },
-    {
-      "id": "LwdULfZC8vc",
-      "title": "unfortunately, success with women is literally this simple.",
-      "publishedAt": "2026-11-17T15:32:09Z",
-      "thumbnail": "thumbs/LwdULfZC8vc.jpg",
-      "views": 326,
-      "likes": 7,
-      "comments": 2,
-      "durationSeconds": 928
     }
   ],
   "longform": {
@@ -528,12 +532,22 @@
     "title": "He Lost 70% of Women After the First Text. Now He's Married in Korea.",
     "publishedAt": "2026-12-01T16:00:18Z",
     "thumbnail": "thumbs/fRNz854BFjg.jpg",
-    "views": 70,
-    "likes": 2,
+    "views": 172,
+    "likes": 3,
     "comments": 0,
     "durationSeconds": 515
   },
   "popularVideos": [
+    {
+      "id": "vPKCmqNqEZM",
+      "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
+      "publishedAt": "2026-11-30T16:05:39Z",
+      "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
+      "views": 4359,
+      "likes": 32,
+      "comments": 23,
+      "durationSeconds": 609
+    },
     {
       "id": "scvzeoMGr-0",
       "title": "She Was On The Phone…So I Did This (NYC)",
@@ -555,21 +569,11 @@
       "durationSeconds": 78
     },
     {
-      "id": "vPKCmqNqEZM",
-      "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
-      "publishedAt": "2026-11-30T16:05:39Z",
-      "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 1774,
-      "likes": 9,
-      "comments": 16,
-      "durationSeconds": 609
-    },
-    {
       "id": "OdU7SQEZeK4",
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1760,
+      "views": 1764,
       "likes": 14,
       "comments": 7,
       "durationSeconds": 239
@@ -579,7 +583,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1720,
+      "views": 1725,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -649,7 +653,7 @@
       "title": "Why Women Instantly Feel the Difference in a Man’s Behavior — High-Value vs Low-Value",
       "publishedAt": "2025-12-27T17:03:17Z",
       "thumbnail": "thumbs/CXgxvfG-2Xc.jpg",
-      "views": 1499,
+      "views": 1500,
       "likes": 28,
       "comments": 13,
       "durationSeconds": 570
@@ -669,7 +673,7 @@
       "title": "I'm Losing 25lbs to Stop Getting 'Indian Rejected' in NYC: 60 Days To Turn Instant No Into Maybe",
       "publishedAt": "2026-02-09T16:41:35Z",
       "thumbnail": "thumbs/9u_ljwE12lk.jpg",
-      "views": 1420,
+      "views": 1421,
       "likes": 15,
       "comments": 14,
       "durationSeconds": 496
@@ -856,6 +860,7 @@
     "RTVZXZmRYvU",
     "vPKCmqNqEZM",
     "wpqfSMB036s",
-    "fRNz854BFjg"
+    "fRNz854BFjg",
+    "geqeLKzhQaU"
   ]
 }

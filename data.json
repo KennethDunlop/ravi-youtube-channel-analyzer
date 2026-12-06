@@ -1,5 +1,5 @@
 {
-  "version": "1.159",
+  "version": "1.160",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 429,
-    "videoCount": 249,
-    "channelViews": 124781,
+    "videoCount": 250,
+    "channelViews": 125618,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-06T07:00:20.311Z",
+    "lastUpdated": "2026-12-06T19:00:16.057Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -339,12 +339,22 @@
   ],
   "videos": [
     {
+      "id": "mrYTZgnjHmQ",
+      "title": "Looksmaxxing Is a Band-Aid. Here's What Actually Fixed Him #shorts",
+      "publishedAt": "2026-12-06T17:00:32Z",
+      "thumbnail": "thumbs/mrYTZgnjHmQ.jpg",
+      "views": 36,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 42
+    },
+    {
       "id": "DPHMcmwWHwY",
       "title": "I Changed One Word on My Dating Profile #shorts",
       "publishedAt": "2026-12-05T17:00:34Z",
       "thumbnail": "thumbs/DPHMcmwWHwY.jpg",
-      "views": 533,
-      "likes": 4,
+      "views": 630,
+      "likes": 5,
       "comments": 0,
       "durationSeconds": 34
     },
@@ -353,7 +363,7 @@
       "title": "He Kept Losing Her After the First Text. Now He's Married #shorts",
       "publishedAt": "2026-12-04T17:00:11Z",
       "thumbnail": "thumbs/ePlDfTa8ufs.jpg",
-      "views": 331,
+      "views": 356,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -363,9 +373,9 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 187,
+      "views": 220,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "durationSeconds": 224
     },
     {
@@ -373,7 +383,7 @@
       "title": "You Out-Earn Him. She Still Left With Him. #shorts",
       "publishedAt": "2026-12-03T17:00:18Z",
       "thumbnail": "thumbs/ssMxC0E0JBk.jpg",
-      "views": 992,
+      "views": 993,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 41
@@ -383,7 +393,7 @@
       "title": "1,000 Approaches. Almost Nothing. Then 6 Women in 54 Nights #shorts",
       "publishedAt": "2026-12-02T17:00:33Z",
       "thumbnail": "thumbs/geqeLKzhQaU.jpg",
-      "views": 132,
+      "views": 131,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 38
@@ -403,7 +413,7 @@
       "title": "He Lost 70% of Women After the First Text. Now He's Married in Korea.",
       "publishedAt": "2026-12-01T16:00:18Z",
       "thumbnail": "thumbs/fRNz854BFjg.jpg",
-      "views": 535,
+      "views": 531,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 515
@@ -413,7 +423,7 @@
       "title": "\"I'd Never Date an Indian Guy.\" I Believed Her for 14 Years #shorts",
       "publishedAt": "2026-11-30T17:00:14Z",
       "thumbnail": "thumbs/RTVZXZmRYvU.jpg",
-      "views": 1029,
+      "views": 1031,
       "likes": 4,
       "comments": 1,
       "durationSeconds": 41
@@ -423,7 +433,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6430,
+      "views": 6422,
       "likes": 50,
       "comments": 31,
       "durationSeconds": 609
@@ -527,16 +537,6 @@
       "likes": 15,
       "comments": 1,
       "durationSeconds": 50
-    },
-    {
-      "id": "XaeICuB35OM",
-      "title": "Brown & Asian Men: Don't Use This Photo on Hinge #shorts",
-      "publishedAt": "2026-11-21T14:34:08Z",
-      "thumbnail": "thumbs/XaeICuB35OM.jpg",
-      "views": 532,
-      "likes": 2,
-      "comments": 1,
-      "durationSeconds": 37
     }
   ],
   "longform": {
@@ -544,9 +544,9 @@
     "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
     "publishedAt": "2026-12-04T16:00:30Z",
     "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-    "views": 187,
+    "views": 220,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "durationSeconds": 224
   },
   "popularVideos": [
@@ -555,7 +555,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6430,
+      "views": 6422,
       "likes": 50,
       "comments": 31,
       "durationSeconds": 609
@@ -877,6 +877,7 @@
     "ssMxC0E0JBk",
     "ePlDfTa8ufs",
     "hLT_CuXbU34",
-    "DPHMcmwWHwY"
+    "DPHMcmwWHwY",
+    "mrYTZgnjHmQ"
   ]
 }

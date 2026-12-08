@@ -1,5 +1,5 @@
 {
-  "version": "1.163",
+  "version": "1.164",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 430,
-    "videoCount": 252,
+    "videoCount": 253,
     "channelViews": 126009,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-08T07:01:02.217Z",
+    "lastUpdated": "2026-12-08T19:01:04.580Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -347,23 +347,33 @@
   ],
   "videos": [
     {
+      "id": "XBa_eOtrl3M",
+      "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
+      "publishedAt": "2026-12-08T17:02:54Z",
+      "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
+      "views": 6,
+      "likes": 1,
+      "comments": 0,
+      "durationSeconds": 39
+    },
+    {
       "id": "UQz8PnVDtB8",
       "title": "I Was a Virgin at 30. Then I Snapped. #shorts",
       "publishedAt": "2026-12-07T17:00:00Z",
       "thumbnail": "thumbs/UQz8PnVDtB8.jpg",
-      "views": 67,
+      "views": 75,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 40
     },
     {
       "id": "rTpSy1HJRmA",
-      "title": "He Approached 184 Girls in a Week. His Conversations Still Died.",
+      "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
       "publishedAt": "2026-12-07T16:00:16Z",
       "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 61,
-      "likes": 2,
-      "comments": 1,
+      "views": 305,
+      "likes": 4,
+      "comments": 3,
       "durationSeconds": 505
     },
     {
@@ -371,7 +381,7 @@
       "title": "Looksmaxxing Is a Band-Aid. Here's What Actually Fixed Him #shorts",
       "publishedAt": "2026-12-06T17:00:32Z",
       "thumbnail": "thumbs/mrYTZgnjHmQ.jpg",
-      "views": 121,
+      "views": 122,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 42
@@ -381,7 +391,7 @@
       "title": "I Changed One Word on My Dating Profile #shorts",
       "publishedAt": "2026-12-05T17:00:34Z",
       "thumbnail": "thumbs/DPHMcmwWHwY.jpg",
-      "views": 679,
+      "views": 681,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 34
@@ -391,7 +401,7 @@
       "title": "He Kept Losing Her After the First Text. Now He's Married #shorts",
       "publishedAt": "2026-12-04T17:00:11Z",
       "thumbnail": "thumbs/ePlDfTa8ufs.jpg",
-      "views": 363,
+      "views": 362,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -401,7 +411,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 291,
+      "views": 293,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -461,7 +471,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6439,
+      "views": 6457,
       "likes": 50,
       "comments": 31,
       "durationSeconds": 609
@@ -535,26 +545,16 @@
       "likes": 0,
       "comments": 0,
       "durationSeconds": 47
-    },
-    {
-      "id": "zyDk7o4phCw",
-      "title": "3 Dates This Week: What Changed for This Asian Engineer #shorts",
-      "publishedAt": "2026-11-24T14:32:32Z",
-      "thumbnail": "thumbs/zyDk7o4phCw.jpg",
-      "views": 1116,
-      "likes": 1,
-      "comments": 0,
-      "durationSeconds": 36
     }
   ],
   "longform": {
     "id": "rTpSy1HJRmA",
-    "title": "He Approached 184 Girls in a Week. His Conversations Still Died.",
+    "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
     "publishedAt": "2026-12-07T16:00:16Z",
     "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-    "views": 61,
-    "likes": 2,
-    "comments": 1,
+    "views": 305,
+    "likes": 4,
+    "comments": 3,
     "durationSeconds": 505
   },
   "popularVideos": [
@@ -563,7 +563,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6439,
+      "views": 6457,
       "likes": 50,
       "comments": 31,
       "durationSeconds": 609
@@ -603,7 +603,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1731,
+      "views": 1732,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -888,6 +888,7 @@
     "DPHMcmwWHwY",
     "mrYTZgnjHmQ",
     "UQz8PnVDtB8",
-    "rTpSy1HJRmA"
+    "rTpSy1HJRmA",
+    "XBa_eOtrl3M"
   ]
 }

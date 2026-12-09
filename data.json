@@ -1,5 +1,5 @@
 {
-  "version": "1.164",
+  "version": "1.165",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 430,
+    "subscriberCount": 431,
     "videoCount": 253,
-    "channelViews": 126009,
+    "channelViews": 126738,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-08T19:01:04.580Z",
+    "lastUpdated": "2026-12-09T07:01:01.845Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -343,6 +343,10 @@
     {
       "date": "2026-12-08",
       "subscriberCount": 430
+    },
+    {
+      "date": "2026-12-09",
+      "subscriberCount": 431
     }
   ],
   "videos": [
@@ -351,7 +355,7 @@
       "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
       "publishedAt": "2026-12-08T17:02:54Z",
       "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
-      "views": 6,
+      "views": 187,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 39
@@ -361,7 +365,7 @@
       "title": "I Was a Virgin at 30. Then I Snapped. #shorts",
       "publishedAt": "2026-12-07T17:00:00Z",
       "thumbnail": "thumbs/UQz8PnVDtB8.jpg",
-      "views": 75,
+      "views": 79,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 40
@@ -371,9 +375,9 @@
       "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
       "publishedAt": "2026-12-07T16:00:16Z",
       "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 305,
-      "likes": 4,
-      "comments": 3,
+      "views": 519,
+      "likes": 5,
+      "comments": 5,
       "durationSeconds": 505
     },
     {
@@ -411,7 +415,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 293,
+      "views": 295,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -471,8 +475,8 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6457,
-      "likes": 50,
+      "views": 6464,
+      "likes": 51,
       "comments": 31,
       "durationSeconds": 609
     },
@@ -552,9 +556,9 @@
     "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
     "publishedAt": "2026-12-07T16:00:16Z",
     "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-    "views": 305,
-    "likes": 4,
-    "comments": 3,
+    "views": 519,
+    "likes": 5,
+    "comments": 5,
     "durationSeconds": 505
   },
   "popularVideos": [
@@ -563,8 +567,8 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6457,
-      "likes": 50,
+      "views": 6464,
+      "likes": 51,
       "comments": 31,
       "durationSeconds": 609
     },
@@ -613,7 +617,7 @@
       "title": "Can I Get 5 Chats in NYC?",
       "publishedAt": "2026-04-18T02:26:38Z",
       "thumbnail": "thumbs/ToMAvRHGBDw.jpg",
-      "views": 1685,
+      "views": 1686,
       "likes": 10,
       "comments": 0,
       "durationSeconds": 16

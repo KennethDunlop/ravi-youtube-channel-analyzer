@@ -1,5 +1,5 @@
 {
-  "version": "1.165",
+  "version": "1.166",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 431,
-    "videoCount": 253,
-    "channelViews": 126738,
+    "videoCount": 255,
+    "channelViews": 126958,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-09T07:01:01.845Z",
+    "lastUpdated": "2026-12-09T19:01:05.989Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -351,12 +351,32 @@
   ],
   "videos": [
     {
+      "id": "Hi_rfyH2U7s",
+      "title": "Why \"Just Be Yourself\" Backfires for Brown and Asian Men",
+      "publishedAt": "2026-12-09T17:05:14Z",
+      "thumbnail": "thumbs/Hi_rfyH2U7s.jpg",
+      "views": 41,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 43
+    },
+    {
+      "id": "N4jBnbjyV0Y",
+      "title": "Never Had a Relationship? It's Not What You Think (I Was One Until 30)",
+      "publishedAt": "2026-12-09T16:00:33Z",
+      "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
+      "views": 19,
+      "likes": 1,
+      "comments": 0,
+      "durationSeconds": 426
+    },
+    {
       "id": "XBa_eOtrl3M",
       "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
       "publishedAt": "2026-12-08T17:02:54Z",
       "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
-      "views": 187,
-      "likes": 1,
+      "views": 225,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 39
     },
@@ -365,7 +385,7 @@
       "title": "I Was a Virgin at 30. Then I Snapped. #shorts",
       "publishedAt": "2026-12-07T17:00:00Z",
       "thumbnail": "thumbs/UQz8PnVDtB8.jpg",
-      "views": 79,
+      "views": 81,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 40
@@ -375,7 +395,7 @@
       "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
       "publishedAt": "2026-12-07T16:00:16Z",
       "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 519,
+      "views": 579,
       "likes": 5,
       "comments": 5,
       "durationSeconds": 505
@@ -415,7 +435,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 295,
+      "views": 298,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -455,7 +475,7 @@
       "title": "He Lost 70% of Women After the First Text. Now He's Married in Korea.",
       "publishedAt": "2026-12-01T16:00:18Z",
       "thumbnail": "thumbs/fRNz854BFjg.jpg",
-      "views": 539,
+      "views": 541,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 515
@@ -475,7 +495,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6464,
+      "views": 6477,
       "likes": 51,
       "comments": 31,
       "durationSeconds": 609
@@ -529,37 +549,17 @@
       "likes": 0,
       "comments": 0,
       "durationSeconds": 49
-    },
-    {
-      "id": "q-ArsEw3yYU",
-      "title": "More Dates Isn't Progress: What Actually Worked for Him #shorts",
-      "publishedAt": "2026-11-25T20:30:34Z",
-      "thumbnail": "thumbs/q-ArsEw3yYU.jpg",
-      "views": 140,
-      "likes": 1,
-      "comments": 0,
-      "durationSeconds": 39
-    },
-    {
-      "id": "0F2QshAl1z0",
-      "title": "Brown & Asian Men on Six Figures: Women Don't Want You? Then Explain K-Dramas #shorts",
-      "publishedAt": "2026-11-25T17:00:39Z",
-      "thumbnail": "thumbs/0F2QshAl1z0.jpg",
-      "views": 91,
-      "likes": 0,
-      "comments": 0,
-      "durationSeconds": 47
     }
   ],
   "longform": {
-    "id": "rTpSy1HJRmA",
-    "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
-    "publishedAt": "2026-12-07T16:00:16Z",
-    "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-    "views": 519,
-    "likes": 5,
-    "comments": 5,
-    "durationSeconds": 505
+    "id": "N4jBnbjyV0Y",
+    "title": "Never Had a Relationship? It's Not What You Think (I Was One Until 30)",
+    "publishedAt": "2026-12-09T16:00:33Z",
+    "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
+    "views": 19,
+    "likes": 1,
+    "comments": 0,
+    "durationSeconds": 426
   },
   "popularVideos": [
     {
@@ -567,7 +567,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6464,
+      "views": 6477,
       "likes": 51,
       "comments": 31,
       "durationSeconds": 609
@@ -708,8 +708,8 @@
       "publishedAt": "2026-09-14T09:13:41Z",
       "thumbnail": "thumbs/jaJt7lNpp2M.jpg",
       "views": 1416,
-      "likes": 19,
-      "comments": 9,
+      "likes": 18,
+      "comments": 4,
       "durationSeconds": 50
     },
     {
@@ -893,6 +893,8 @@
     "mrYTZgnjHmQ",
     "UQz8PnVDtB8",
     "rTpSy1HJRmA",
-    "XBa_eOtrl3M"
+    "XBa_eOtrl3M",
+    "Hi_rfyH2U7s",
+    "N4jBnbjyV0Y"
   ]
 }

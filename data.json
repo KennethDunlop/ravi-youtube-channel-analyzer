@@ -1,5 +1,5 @@
 {
-  "version": "1.169",
+  "version": "1.170",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 431,
-    "videoCount": 256,
-    "channelViews": 127909,
+    "subscriberCount": 435,
+    "videoCount": 258,
+    "channelViews": 128333,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-11T07:01:02.140Z",
+    "lastUpdated": "2026-12-11T19:00:56.322Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -354,18 +354,38 @@
     },
     {
       "date": "2026-12-11",
-      "subscriberCount": 431
+      "subscriberCount": 435
     }
   ],
   "videos": [
+    {
+      "id": "SWfYZq4hz3g",
+      "title": "Promoted at Work. Never Been on a Date at 30. Here's Why",
+      "publishedAt": "2026-12-11T17:11:29Z",
+      "thumbnail": "thumbs/SWfYZq4hz3g.jpg",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 40
+    },
+    {
+      "id": "bNGZdm3qglM",
+      "title": "it took me 6 months to get one match. why dating apps are harder for brown and asian men",
+      "publishedAt": "2026-12-11T16:00:11Z",
+      "thumbnail": "thumbs/bNGZdm3qglM.jpg",
+      "views": 22,
+      "likes": 4,
+      "comments": 2,
+      "durationSeconds": 489
+    },
     {
       "id": "rEIoVOvvIa8",
       "title": "3 Signs She Sees You as Husband Material, Not a Date",
       "publishedAt": "2026-12-10T17:07:06Z",
       "thumbnail": "thumbs/rEIoVOvvIa8.jpg",
-      "views": 389,
+      "views": 536,
       "likes": 5,
-      "comments": 1,
+      "comments": 4,
       "durationSeconds": 42
     },
     {
@@ -373,7 +393,7 @@
       "title": "Why \"Just Be Yourself\" Backfires for Brown and Asian Men",
       "publishedAt": "2026-12-09T17:05:14Z",
       "thumbnail": "thumbs/Hi_rfyH2U7s.jpg",
-      "views": 349,
+      "views": 361,
       "likes": 3,
       "comments": 6,
       "durationSeconds": 43
@@ -383,9 +403,9 @@
       "title": "Why I Reached 30 Without Ever Having a Girlfriend",
       "publishedAt": "2026-12-09T16:00:33Z",
       "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-      "views": 105,
-      "likes": 3,
-      "comments": 1,
+      "views": 224,
+      "likes": 4,
+      "comments": 3,
       "durationSeconds": 426
     },
     {
@@ -393,7 +413,7 @@
       "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
       "publishedAt": "2026-12-08T17:02:54Z",
       "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
-      "views": 281,
+      "views": 283,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 39
@@ -403,7 +423,7 @@
       "title": "I Was a Virgin at 30. Then I Snapped. #shorts",
       "publishedAt": "2026-12-07T17:00:00Z",
       "thumbnail": "thumbs/UQz8PnVDtB8.jpg",
-      "views": 87,
+      "views": 88,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 40
@@ -413,8 +433,8 @@
       "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
       "publishedAt": "2026-12-07T16:00:16Z",
       "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 659,
-      "likes": 5,
+      "views": 665,
+      "likes": 4,
       "comments": 5,
       "durationSeconds": 505
     },
@@ -423,7 +443,7 @@
       "title": "Looksmaxxing Is a Band-Aid. Here's What Actually Fixed Him #shorts",
       "publishedAt": "2026-12-06T17:00:32Z",
       "thumbnail": "thumbs/mrYTZgnjHmQ.jpg",
-      "views": 122,
+      "views": 123,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 42
@@ -433,7 +453,7 @@
       "title": "I Changed One Word on My Dating Profile #shorts",
       "publishedAt": "2026-12-05T17:00:34Z",
       "thumbnail": "thumbs/DPHMcmwWHwY.jpg",
-      "views": 685,
+      "views": 686,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 34
@@ -453,7 +473,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 298,
+      "views": 300,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -493,8 +513,8 @@
       "title": "He Lost 70% of Women After the First Text. Now He's Married in Korea.",
       "publishedAt": "2026-12-01T16:00:18Z",
       "thumbnail": "thumbs/fRNz854BFjg.jpg",
-      "views": 544,
-      "likes": 5,
+      "views": 546,
+      "likes": 4,
       "comments": 0,
       "durationSeconds": 515
     },
@@ -513,7 +533,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6520,
+      "views": 6530,
       "likes": 51,
       "comments": 31,
       "durationSeconds": 609
@@ -537,37 +557,17 @@
       "likes": 2,
       "comments": 0,
       "durationSeconds": 47
-    },
-    {
-      "id": "zWyxo-isPo0",
-      "title": "Brown & Asian Men on Six Figures: Stop Trying to Look White #shorts",
-      "publishedAt": "2026-11-27T17:00:01Z",
-      "thumbnail": "thumbs/zWyxo-isPo0.jpg",
-      "views": 118,
-      "likes": 0,
-      "comments": 0,
-      "durationSeconds": 48
-    },
-    {
-      "id": "hBpkydZKhM8",
-      "title": "Brown & Asian Men on Six Figures: Same Guy, 5 Years Apart. What Changed? #shorts",
-      "publishedAt": "2026-11-26T19:47:24Z",
-      "thumbnail": "thumbs/hBpkydZKhM8.jpg",
-      "views": 150,
-      "likes": 0,
-      "comments": 0,
-      "durationSeconds": 45
     }
   ],
   "longform": {
-    "id": "N4jBnbjyV0Y",
-    "title": "Why I Reached 30 Without Ever Having a Girlfriend",
-    "publishedAt": "2026-12-09T16:00:33Z",
-    "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-    "views": 105,
-    "likes": 3,
-    "comments": 1,
-    "durationSeconds": 426
+    "id": "bNGZdm3qglM",
+    "title": "it took me 6 months to get one match. why dating apps are harder for brown and asian men",
+    "publishedAt": "2026-12-11T16:00:11Z",
+    "thumbnail": "thumbs/bNGZdm3qglM.jpg",
+    "views": 22,
+    "likes": 4,
+    "comments": 2,
+    "durationSeconds": 489
   },
   "popularVideos": [
     {
@@ -575,7 +575,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6520,
+      "views": 6530,
       "likes": 51,
       "comments": 31,
       "durationSeconds": 609
@@ -605,7 +605,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1773,
+      "views": 1775,
       "likes": 14,
       "comments": 7,
       "durationSeconds": 239
@@ -904,6 +904,8 @@
     "XBa_eOtrl3M",
     "Hi_rfyH2U7s",
     "N4jBnbjyV0Y",
-    "rEIoVOvvIa8"
+    "rEIoVOvvIa8",
+    "SWfYZq4hz3g",
+    "bNGZdm3qglM"
   ]
 }

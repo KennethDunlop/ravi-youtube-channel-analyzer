@@ -1,5 +1,5 @@
 {
-  "version": "1.173",
+  "version": "1.174",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 440,
-    "videoCount": 260,
-    "channelViews": 129519,
+    "videoCount": 262,
+    "channelViews": 129882,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-13T07:00:54.215Z",
+    "lastUpdated": "2026-12-13T19:00:14.176Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -367,11 +367,31 @@
   ],
   "videos": [
     {
+      "id": "Eplk3WQE4DE",
+      "title": "Take Your Job Title Off Your Hinge. Seriously #shorts",
+      "publishedAt": "2026-12-13T17:08:13Z",
+      "thumbnail": "thumbs/Eplk3WQE4DE.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 44
+    },
+    {
+      "id": "yiQ4Ty0MaqE",
+      "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
+      "publishedAt": "2026-12-13T16:00:08Z",
+      "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "durationSeconds": 213
+    },
+    {
       "id": "eY2606Bf55M",
       "title": "It Might Not Be Your Face. Try This Dating App Test",
       "publishedAt": "2026-12-12T17:10:03Z",
       "thumbnail": "thumbs/eY2606Bf55M.jpg",
-      "views": 152,
+      "views": 260,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 36
@@ -381,9 +401,9 @@
       "title": "I Got the Dream Tech Job. Then 40 Dates Went Nowhere.",
       "publishedAt": "2026-12-12T16:00:16Z",
       "thumbnail": "thumbs/W0crP-AkxEY.jpg",
-      "views": 17,
+      "views": 30,
       "likes": 0,
-      "comments": 2,
+      "comments": 3,
       "durationSeconds": 495
     },
     {
@@ -391,7 +411,7 @@
       "title": "Promoted at Work. Never Been on a Date at 30. Here's Why",
       "publishedAt": "2026-12-11T17:11:29Z",
       "thumbnail": "thumbs/SWfYZq4hz3g.jpg",
-      "views": 165,
+      "views": 192,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -401,7 +421,7 @@
       "title": "One Match in 6 Months as a Brown Guy in London. Here's What Was Wrong",
       "publishedAt": "2026-12-11T16:00:11Z",
       "thumbnail": "thumbs/bNGZdm3qglM.jpg",
-      "views": 346,
+      "views": 529,
       "likes": 5,
       "comments": 5,
       "durationSeconds": 489
@@ -431,7 +451,7 @@
       "title": "Why I Reached 30 Without Ever Having a Girlfriend",
       "publishedAt": "2026-12-09T16:00:33Z",
       "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-      "views": 378,
+      "views": 389,
       "likes": 5,
       "comments": 3,
       "durationSeconds": 426
@@ -461,7 +481,7 @@
       "title": "19 Instant Dates in 3 Months. He Still Couldn't Keep Her Talking",
       "publishedAt": "2026-12-07T16:00:16Z",
       "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 668,
+      "views": 669,
       "likes": 4,
       "comments": 5,
       "durationSeconds": 505
@@ -491,7 +511,7 @@
       "title": "He Kept Losing Her After the First Text. Now He's Married #shorts",
       "publishedAt": "2026-12-04T17:00:11Z",
       "thumbnail": "thumbs/ePlDfTa8ufs.jpg",
-      "views": 366,
+      "views": 370,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -501,7 +521,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 303,
+      "views": 304,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -545,37 +565,17 @@
       "likes": 4,
       "comments": 0,
       "durationSeconds": 515
-    },
-    {
-      "id": "RTVZXZmRYvU",
-      "title": "\"I'd Never Date an Indian Guy.\" I Believed Her for 14 Years #shorts",
-      "publishedAt": "2026-11-30T17:00:14Z",
-      "thumbnail": "thumbs/RTVZXZmRYvU.jpg",
-      "views": 1041,
-      "likes": 4,
-      "comments": 1,
-      "durationSeconds": 41
-    },
-    {
-      "id": "vPKCmqNqEZM",
-      "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
-      "publishedAt": "2026-11-30T16:05:39Z",
-      "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6570,
-      "likes": 51,
-      "comments": 31,
-      "durationSeconds": 609
     }
   ],
   "longform": {
-    "id": "W0crP-AkxEY",
-    "title": "I Got the Dream Tech Job. Then 40 Dates Went Nowhere.",
-    "publishedAt": "2026-12-12T16:00:16Z",
-    "thumbnail": "thumbs/W0crP-AkxEY.jpg",
-    "views": 17,
+    "id": "yiQ4Ty0MaqE",
+    "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
+    "publishedAt": "2026-12-13T16:00:08Z",
+    "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
+    "views": 3,
     "likes": 0,
-    "comments": 2,
-    "durationSeconds": 495
+    "comments": 1,
+    "durationSeconds": 213
   },
   "popularVideos": [
     {
@@ -583,8 +583,8 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6570,
-      "likes": 51,
+      "views": 6581,
+      "likes": 52,
       "comments": 31,
       "durationSeconds": 609
     },
@@ -613,7 +613,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1777,
+      "views": 1778,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -643,7 +643,7 @@
       "title": "Brown Men Must Take 3 STEPS To Win In Western Dating",
       "publishedAt": "2026-09-26T21:30:10Z",
       "thumbnail": "thumbs/GXwbtnKC8h0.jpg",
-      "views": 1684,
+      "views": 1685,
       "likes": 9,
       "comments": 2,
       "durationSeconds": 124
@@ -916,6 +916,8 @@
     "SWfYZq4hz3g",
     "bNGZdm3qglM",
     "eY2606Bf55M",
-    "W0crP-AkxEY"
+    "W0crP-AkxEY",
+    "Eplk3WQE4DE",
+    "yiQ4Ty0MaqE"
   ]
 }

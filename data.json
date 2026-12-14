@@ -1,5 +1,5 @@
 {
-  "version": "1.174",
+  "version": "1.175",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 440,
+    "subscriberCount": 441,
     "videoCount": 262,
-    "channelViews": 129882,
+    "channelViews": 130299,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-13T19:00:14.176Z",
+    "lastUpdated": "2026-12-14T07:00:08.763Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -363,6 +363,10 @@
     {
       "date": "2026-12-13",
       "subscriberCount": 440
+    },
+    {
+      "date": "2026-12-14",
+      "subscriberCount": 441
     }
   ],
   "videos": [
@@ -371,7 +375,7 @@
       "title": "Take Your Job Title Off Your Hinge. Seriously #shorts",
       "publishedAt": "2026-12-13T17:08:13Z",
       "thumbnail": "thumbs/Eplk3WQE4DE.jpg",
-      "views": 0,
+      "views": 72,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 44
@@ -381,7 +385,7 @@
       "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
       "publishedAt": "2026-12-13T16:00:08Z",
       "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
-      "views": 3,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 213
@@ -391,7 +395,7 @@
       "title": "It Might Not Be Your Face. Try This Dating App Test",
       "publishedAt": "2026-12-12T17:10:03Z",
       "thumbnail": "thumbs/eY2606Bf55M.jpg",
-      "views": 260,
+      "views": 290,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 36
@@ -401,8 +405,8 @@
       "title": "I Got the Dream Tech Job. Then 40 Dates Went Nowhere.",
       "publishedAt": "2026-12-12T16:00:16Z",
       "thumbnail": "thumbs/W0crP-AkxEY.jpg",
-      "views": 30,
-      "likes": 0,
+      "views": 53,
+      "likes": 1,
       "comments": 3,
       "durationSeconds": 495
     },
@@ -411,7 +415,7 @@
       "title": "Promoted at Work. Never Been on a Date at 30. Here's Why",
       "publishedAt": "2026-12-11T17:11:29Z",
       "thumbnail": "thumbs/SWfYZq4hz3g.jpg",
-      "views": 192,
+      "views": 191,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -421,7 +425,7 @@
       "title": "One Match in 6 Months as a Brown Guy in London. Here's What Was Wrong",
       "publishedAt": "2026-12-11T16:00:11Z",
       "thumbnail": "thumbs/bNGZdm3qglM.jpg",
-      "views": 529,
+      "views": 685,
       "likes": 5,
       "comments": 5,
       "durationSeconds": 489
@@ -451,7 +455,7 @@
       "title": "Why I Reached 30 Without Ever Having a Girlfriend",
       "publishedAt": "2026-12-09T16:00:33Z",
       "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-      "views": 389,
+      "views": 401,
       "likes": 5,
       "comments": 3,
       "durationSeconds": 426
@@ -521,7 +525,7 @@
       "title": "He Knew How Women Work. He Still Watched Every Chance Slip Away",
       "publishedAt": "2026-12-04T16:00:30Z",
       "thumbnail": "thumbs/hLT_CuXbU34.jpg",
-      "views": 304,
+      "views": 305,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 224
@@ -572,7 +576,7 @@
     "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
     "publishedAt": "2026-12-13T16:00:08Z",
     "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
-    "views": 3,
+    "views": 23,
     "likes": 0,
     "comments": 1,
     "durationSeconds": 213
@@ -583,7 +587,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6581,
+      "views": 6588,
       "likes": 52,
       "comments": 31,
       "durationSeconds": 609
@@ -613,7 +617,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1778,
+      "views": 1781,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -623,10 +627,20 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1737,
+      "views": 1738,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
+    },
+    {
+      "id": "GXwbtnKC8h0",
+      "title": "Brown Men Must Take 3 STEPS To Win In Western Dating",
+      "publishedAt": "2026-09-26T21:30:10Z",
+      "thumbnail": "thumbs/GXwbtnKC8h0.jpg",
+      "views": 1686,
+      "likes": 9,
+      "comments": 2,
+      "durationSeconds": 124
     },
     {
       "id": "ToMAvRHGBDw",
@@ -637,16 +651,6 @@
       "likes": 10,
       "comments": 0,
       "durationSeconds": 16
-    },
-    {
-      "id": "GXwbtnKC8h0",
-      "title": "Brown Men Must Take 3 STEPS To Win In Western Dating",
-      "publishedAt": "2026-09-26T21:30:10Z",
-      "thumbnail": "thumbs/GXwbtnKC8h0.jpg",
-      "views": 1685,
-      "likes": 9,
-      "comments": 2,
-      "durationSeconds": 124
     },
     {
       "id": "dKGZva_EwUo",

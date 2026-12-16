@@ -1,5 +1,5 @@
 {
-  "version": "1.179",
+  "version": "1.180",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 444,
-    "videoCount": 268,
-    "channelViews": 132465,
+    "subscriberCount": 447,
+    "videoCount": 272,
+    "channelViews": 133125,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-16T07:00:09.637Z",
+    "lastUpdated": "2026-12-16T19:00:17.260Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -374,17 +374,57 @@
     },
     {
       "date": "2026-12-16",
-      "subscriberCount": 444
+      "subscriberCount": 447
     }
   ],
   "videos": [
+    {
+      "id": "3hnaTdbu6yQ",
+      "title": "Brown & Asian Men: Exotic or a Stereotype?",
+      "publishedAt": "2026-12-16T17:10:39Z",
+      "thumbnail": "thumbs/3hnaTdbu6yQ.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 59
+    },
+    {
+      "id": "nkIfCZ3UxbY",
+      "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
+      "publishedAt": "2026-12-16T16:00:28Z",
+      "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
+      "views": 9,
+      "likes": 0,
+      "comments": 1,
+      "durationSeconds": 923
+    },
+    {
+      "id": "5Y_8aak8HaM",
+      "title": "\"I'm Not a Natural.\" Natural Is a B.S. Word",
+      "publishedAt": "2026-12-16T14:04:44Z",
+      "thumbnail": "thumbs/5Y_8aak8HaM.jpg",
+      "views": 70,
+      "likes": 2,
+      "comments": 0,
+      "durationSeconds": 32
+    },
+    {
+      "id": "pkPnwyKjV8s",
+      "title": "I Thought He'd Just Try to Sell Me",
+      "publishedAt": "2026-12-16T12:03:49Z",
+      "thumbnail": "thumbs/pkPnwyKjV8s.jpg",
+      "views": 114,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 30
+    },
     {
       "id": "_GqOoyVYEtY",
       "title": "Brown & Asian Men: Make Her Ask This One Question",
       "publishedAt": "2026-12-15T17:15:33Z",
       "thumbnail": "thumbs/_GqOoyVYEtY.jpg",
-      "views": 177,
-      "likes": 2,
+      "views": 425,
+      "likes": 5,
       "comments": 0,
       "durationSeconds": 55
     },
@@ -393,8 +433,8 @@
       "title": "5 Years of Quitting. Now 97 Days in a Row",
       "publishedAt": "2026-12-15T12:05:38Z",
       "thumbnail": "thumbs/THkG7pGscB0.jpg",
-      "views": 719,
-      "likes": 4,
+      "views": 931,
+      "likes": 5,
       "comments": 0,
       "durationSeconds": 23
     },
@@ -403,8 +443,8 @@
       "title": "She Offered the Meetup. He Sent a Thumbs-Up",
       "publishedAt": "2026-12-15T09:08:06Z",
       "thumbnail": "thumbs/mmncSMysnuQ.jpg",
-      "views": 270,
-      "likes": 0,
+      "views": 405,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 29
     },
@@ -413,7 +453,7 @@
       "title": "Our Most Affordable Program Ever. Here's the Honest Reason Why",
       "publishedAt": "2026-12-15T07:04:14Z",
       "thumbnail": "thumbs/hzAx-bU_QJ4.jpg",
-      "views": 29,
+      "views": 36,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -423,7 +463,7 @@
       "title": "Brown & Asian Men: Remove These 3 Things From Your Dating Profile",
       "publishedAt": "2026-12-14T16:13:56Z",
       "thumbnail": "thumbs/mg-osGfSeOY.jpg",
-      "views": 161,
+      "views": 164,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 55
@@ -433,7 +473,7 @@
       "title": "1,000 Approaches, Almost Nothing. Then 15 Instant Dates in 54 Nights",
       "publishedAt": "2026-12-14T16:00:24Z",
       "thumbnail": "thumbs/5G40VG8YnMs.jpg",
-      "views": 279,
+      "views": 326,
       "likes": 5,
       "comments": 1,
       "durationSeconds": 452
@@ -443,7 +483,7 @@
       "title": "Take Your Job Title Off Your Hinge. Seriously #shorts",
       "publishedAt": "2026-12-13T17:08:13Z",
       "thumbnail": "thumbs/Eplk3WQE4DE.jpg",
-      "views": 89,
+      "views": 90,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 44
@@ -453,7 +493,7 @@
       "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
       "publishedAt": "2026-12-13T16:00:08Z",
       "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
-      "views": 54,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 213
@@ -463,7 +503,7 @@
       "title": "It Might Not Be Your Face. Try This Dating App Test",
       "publishedAt": "2026-12-12T17:10:03Z",
       "thumbnail": "thumbs/eY2606Bf55M.jpg",
-      "views": 306,
+      "views": 307,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 36
@@ -473,7 +513,7 @@
       "title": "I Got the Dream Tech Job. Then 40 Dates Went Nowhere.",
       "publishedAt": "2026-12-12T16:00:16Z",
       "thumbnail": "thumbs/W0crP-AkxEY.jpg",
-      "views": 231,
+      "views": 243,
       "likes": 2,
       "comments": 3,
       "durationSeconds": 495
@@ -493,7 +533,7 @@
       "title": "I Got One Match in 6 Months as a Brown Guy in London. Here's What Was Wrong",
       "publishedAt": "2026-12-11T16:00:11Z",
       "thumbnail": "thumbs/bNGZdm3qglM.jpg",
-      "views": 1059,
+      "views": 1060,
       "likes": 5,
       "comments": 7,
       "durationSeconds": 489
@@ -523,7 +563,7 @@
       "title": "Why I Reached 30 Without Ever Having a Girlfriend",
       "publishedAt": "2026-12-09T16:00:33Z",
       "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-      "views": 414,
+      "views": 416,
       "likes": 7,
       "comments": 3,
       "durationSeconds": 426
@@ -533,61 +573,21 @@
       "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
       "publishedAt": "2026-12-08T17:02:54Z",
       "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
-      "views": 284,
+      "views": 285,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 39
-    },
-    {
-      "id": "UQz8PnVDtB8",
-      "title": "I Was a Virgin at 30. Then I Snapped. #shorts",
-      "publishedAt": "2026-12-07T17:00:00Z",
-      "thumbnail": "thumbs/UQz8PnVDtB8.jpg",
-      "views": 92,
-      "likes": 2,
-      "comments": 0,
-      "durationSeconds": 40
-    },
-    {
-      "id": "rTpSy1HJRmA",
-      "title": "\"I've Gone on 19 Instant Dates in 3 Months.\" His Conversations Still Died",
-      "publishedAt": "2026-12-07T16:00:16Z",
-      "thumbnail": "thumbs/rTpSy1HJRmA.jpg",
-      "views": 675,
-      "likes": 4,
-      "comments": 5,
-      "durationSeconds": 505
-    },
-    {
-      "id": "mrYTZgnjHmQ",
-      "title": "Looksmaxxing Is a Band-Aid. Here's What Actually Fixed Him #shorts",
-      "publishedAt": "2026-12-06T17:00:32Z",
-      "thumbnail": "thumbs/mrYTZgnjHmQ.jpg",
-      "views": 125,
-      "likes": 1,
-      "comments": 0,
-      "durationSeconds": 42
-    },
-    {
-      "id": "DPHMcmwWHwY",
-      "title": "I Changed One Word on My Dating Profile #shorts",
-      "publishedAt": "2026-12-05T17:00:34Z",
-      "thumbnail": "thumbs/DPHMcmwWHwY.jpg",
-      "views": 687,
-      "likes": 5,
-      "comments": 0,
-      "durationSeconds": 34
     }
   ],
   "longform": {
-    "id": "5G40VG8YnMs",
-    "title": "1,000 Approaches, Almost Nothing. Then 15 Instant Dates in 54 Nights",
-    "publishedAt": "2026-12-14T16:00:24Z",
-    "thumbnail": "thumbs/5G40VG8YnMs.jpg",
-    "views": 279,
-    "likes": 5,
+    "id": "nkIfCZ3UxbY",
+    "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
+    "publishedAt": "2026-12-16T16:00:28Z",
+    "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
+    "views": 9,
+    "likes": 0,
     "comments": 1,
-    "durationSeconds": 452
+    "durationSeconds": 923
   },
   "popularVideos": [
     {
@@ -595,7 +595,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6635,
+      "views": 6641,
       "likes": 51,
       "comments": 31,
       "durationSeconds": 609
@@ -936,6 +936,10 @@
     "_GqOoyVYEtY",
     "THkG7pGscB0",
     "mmncSMysnuQ",
-    "hzAx-bU_QJ4"
+    "hzAx-bU_QJ4",
+    "3hnaTdbu6yQ",
+    "nkIfCZ3UxbY",
+    "5Y_8aak8HaM",
+    "pkPnwyKjV8s"
   ]
 }

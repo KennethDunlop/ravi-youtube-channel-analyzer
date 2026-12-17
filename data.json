@@ -1,5 +1,5 @@
 {
-  "version": "1.181",
+  "version": "1.182",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 447,
-    "videoCount": 272,
-    "channelViews": 134012,
+    "videoCount": 276,
+    "channelViews": 134272,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-17T07:00:09.839Z",
+    "lastUpdated": "2026-12-17T19:00:16.283Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -383,11 +383,51 @@
   ],
   "videos": [
     {
+      "id": "Hz4tJ2cFTdk",
+      "title": "Brown & Asian Men: Her Parents Would Pick You. That's the Problem",
+      "publishedAt": "2026-12-17T17:07:55Z",
+      "thumbnail": "thumbs/Hz4tJ2cFTdk.jpg",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 60
+    },
+    {
+      "id": "ll8YN9xjp9U",
+      "title": "I'm Cutting My Coaching Price by 75%. I Want Your Before and After",
+      "publishedAt": "2026-12-17T16:00:03Z",
+      "thumbnail": "thumbs/ll8YN9xjp9U.jpg",
+      "views": 6,
+      "likes": 0,
+      "comments": 1,
+      "durationSeconds": 390
+    },
+    {
+      "id": "RZrOeuGOG9g",
+      "title": "Scared to Text Her Back. Now He's Setting Up Dates",
+      "publishedAt": "2026-12-17T14:05:36Z",
+      "thumbnail": "thumbs/RZrOeuGOG9g.jpg",
+      "views": 152,
+      "likes": 4,
+      "comments": 0,
+      "durationSeconds": 23
+    },
+    {
+      "id": "hb8oFNqoQpg",
+      "title": "My Coach Called Me Fat. I Didn't Even See It",
+      "publishedAt": "2026-12-17T12:05:11Z",
+      "thumbnail": "thumbs/hb8oFNqoQpg.jpg",
+      "views": 80,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 21
+    },
+    {
       "id": "3hnaTdbu6yQ",
       "title": "Brown & Asian Men: Exotic or a Stereotype?",
       "publishedAt": "2026-12-16T17:10:39Z",
       "thumbnail": "thumbs/3hnaTdbu6yQ.jpg",
-      "views": 11,
+      "views": 14,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 59
@@ -397,8 +437,8 @@
       "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
       "publishedAt": "2026-12-16T16:00:28Z",
       "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
-      "views": 23,
-      "likes": 0,
+      "views": 28,
+      "likes": 1,
       "comments": 1,
       "durationSeconds": 923
     },
@@ -407,7 +447,7 @@
       "title": "\"I'm Not a Natural.\" Natural Is a B.S. Word",
       "publishedAt": "2026-12-16T14:04:44Z",
       "thumbnail": "thumbs/5Y_8aak8HaM.jpg",
-      "views": 107,
+      "views": 123,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 32
@@ -417,7 +457,7 @@
       "title": "I Thought He'd Just Try to Sell Me",
       "publishedAt": "2026-12-16T12:03:49Z",
       "thumbnail": "thumbs/pkPnwyKjV8s.jpg",
-      "views": 135,
+      "views": 151,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 30
@@ -427,7 +467,7 @@
       "title": "Brown & Asian Men: Make Her Ask This One Question",
       "publishedAt": "2026-12-15T17:15:33Z",
       "thumbnail": "thumbs/_GqOoyVYEtY.jpg",
-      "views": 488,
+      "views": 510,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 55
@@ -437,7 +477,7 @@
       "title": "5 Years of Quitting. Now 97 Days in a Row",
       "publishedAt": "2026-12-15T12:05:38Z",
       "thumbnail": "thumbs/THkG7pGscB0.jpg",
-      "views": 947,
+      "views": 992,
       "likes": 6,
       "comments": 0,
       "durationSeconds": 23
@@ -447,7 +487,7 @@
       "title": "She Offered the Meetup. He Sent a Thumbs-Up",
       "publishedAt": "2026-12-15T09:08:06Z",
       "thumbnail": "thumbs/mmncSMysnuQ.jpg",
-      "views": 535,
+      "views": 562,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 29
@@ -477,7 +517,7 @@
       "title": "1,000 Approaches, Almost Nothing. Then 15 Instant Dates in 54 Nights",
       "publishedAt": "2026-12-14T16:00:24Z",
       "thumbnail": "thumbs/5G40VG8YnMs.jpg",
-      "views": 424,
+      "views": 429,
       "likes": 5,
       "comments": 1,
       "durationSeconds": 452
@@ -497,7 +537,7 @@
       "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
       "publishedAt": "2026-12-13T16:00:08Z",
       "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
-      "views": 71,
+      "views": 72,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 213
@@ -517,7 +557,7 @@
       "title": "I Got the Dream Tech Job. Then 40 Dates Went Nowhere.",
       "publishedAt": "2026-12-12T16:00:16Z",
       "thumbnail": "thumbs/W0crP-AkxEY.jpg",
-      "views": 248,
+      "views": 250,
       "likes": 2,
       "comments": 3,
       "durationSeconds": 495
@@ -541,57 +581,17 @@
       "likes": 5,
       "comments": 7,
       "durationSeconds": 489
-    },
-    {
-      "id": "rEIoVOvvIa8",
-      "title": "3 Signs She Sees You as Husband Material, Not a Date",
-      "publishedAt": "2026-12-10T17:07:06Z",
-      "thumbnail": "thumbs/rEIoVOvvIa8.jpg",
-      "views": 776,
-      "likes": 8,
-      "comments": 4,
-      "durationSeconds": 42
-    },
-    {
-      "id": "Hi_rfyH2U7s",
-      "title": "Why \"Just Be Yourself\" Backfires for Brown and Asian Men",
-      "publishedAt": "2026-12-09T17:05:14Z",
-      "thumbnail": "thumbs/Hi_rfyH2U7s.jpg",
-      "views": 366,
-      "likes": 3,
-      "comments": 6,
-      "durationSeconds": 43
-    },
-    {
-      "id": "N4jBnbjyV0Y",
-      "title": "Why I Reached 30 Without Ever Having a Girlfriend",
-      "publishedAt": "2026-12-09T16:00:33Z",
-      "thumbnail": "thumbs/N4jBnbjyV0Y.jpg",
-      "views": 420,
-      "likes": 7,
-      "comments": 3,
-      "durationSeconds": 426
-    },
-    {
-      "id": "XBa_eOtrl3M",
-      "title": "Successful Career, Still a Virgin at 30. Then It Hit Me",
-      "publishedAt": "2026-12-08T17:02:54Z",
-      "thumbnail": "thumbs/XBa_eOtrl3M.jpg",
-      "views": 285,
-      "likes": 2,
-      "comments": 0,
-      "durationSeconds": 39
     }
   ],
   "longform": {
-    "id": "nkIfCZ3UxbY",
-    "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
-    "publishedAt": "2026-12-16T16:00:28Z",
-    "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
-    "views": 23,
+    "id": "ll8YN9xjp9U",
+    "title": "I'm Cutting My Coaching Price by 75%. I Want Your Before and After",
+    "publishedAt": "2026-12-17T16:00:03Z",
+    "thumbnail": "thumbs/ll8YN9xjp9U.jpg",
+    "views": 6,
     "likes": 0,
     "comments": 1,
-    "durationSeconds": 923
+    "durationSeconds": 390
   },
   "popularVideos": [
     {
@@ -599,9 +599,9 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6651,
+      "views": 6662,
       "likes": 51,
-      "comments": 31,
+      "comments": 29,
       "durationSeconds": 609
     },
     {
@@ -639,7 +639,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1741,
+      "views": 1742,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -944,6 +944,10 @@
     "3hnaTdbu6yQ",
     "nkIfCZ3UxbY",
     "5Y_8aak8HaM",
-    "pkPnwyKjV8s"
+    "pkPnwyKjV8s",
+    "Hz4tJ2cFTdk",
+    "ll8YN9xjp9U",
+    "RZrOeuGOG9g",
+    "hb8oFNqoQpg"
   ]
 }

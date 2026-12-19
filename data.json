@@ -1,5 +1,5 @@
 {
-  "version": "1.184",
+  "version": "1.185",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 448,
+    "subscriberCount": 447,
     "videoCount": 280,
-    "channelViews": 135222,
+    "channelViews": 135523,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-18T19:00:17.654Z",
+    "lastUpdated": "2026-12-19T07:00:31.354Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -383,6 +383,10 @@
     {
       "date": "2026-12-18",
       "subscriberCount": 448
+    },
+    {
+      "date": "2026-12-19",
+      "subscriberCount": 447
     }
   ],
   "videos": [
@@ -391,9 +395,9 @@
       "title": "Brown & Asian Men: Muscle Won't Save You",
       "publishedAt": "2026-12-18T17:07:59Z",
       "thumbnail": "thumbs/RyAiv6pJU0c.jpg",
-      "views": 38,
-      "likes": 1,
-      "comments": 0,
+      "views": 107,
+      "likes": 0,
+      "comments": 2,
       "durationSeconds": 52
     },
     {
@@ -401,8 +405,8 @@
       "title": "\"1-2 Negligible Likes Here and There.\" Week One on His New Profile: 4 Dates Booked",
       "publishedAt": "2026-12-18T16:00:20Z",
       "thumbnail": "thumbs/raSW2LXbNfI.jpg",
-      "views": 3,
-      "likes": 0,
+      "views": 36,
+      "likes": 2,
       "comments": 1,
       "durationSeconds": 417
     },
@@ -411,8 +415,8 @@
       "title": "Asked About Her Family? 'Yes' Means Nothing",
       "publishedAt": "2026-12-18T14:04:45Z",
       "thumbnail": "thumbs/5XUmJGCjT5I.jpg",
-      "views": 188,
-      "likes": 1,
+      "views": 295,
+      "likes": 0,
       "comments": 0,
       "durationSeconds": 33
     },
@@ -421,8 +425,8 @@
       "title": "The Dating Advice Was Fine. My Brain Had Malware",
       "publishedAt": "2026-12-18T12:05:02Z",
       "thumbnail": "thumbs/VKXLexfNxL0.jpg",
-      "views": 37,
-      "likes": 0,
+      "views": 61,
+      "likes": 1,
       "comments": 0,
       "durationSeconds": 27
     },
@@ -431,7 +435,7 @@
       "title": "Brown & Asian Men: Her Parents Would Pick You. That's the Problem",
       "publishedAt": "2026-12-17T17:07:55Z",
       "thumbnail": "thumbs/Hz4tJ2cFTdk.jpg",
-      "views": 172,
+      "views": 234,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 60
@@ -441,7 +445,7 @@
       "title": "I'm Cutting My Coaching Price by 75%. I Want Your Before and After",
       "publishedAt": "2026-12-17T16:00:03Z",
       "thumbnail": "thumbs/ll8YN9xjp9U.jpg",
-      "views": 38,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 390
@@ -451,7 +455,7 @@
       "title": "Scared to Text Her Back. Now He's Setting Up Dates",
       "publishedAt": "2026-12-17T14:05:36Z",
       "thumbnail": "thumbs/RZrOeuGOG9g.jpg",
-      "views": 369,
+      "views": 389,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 23
@@ -461,7 +465,7 @@
       "title": "My Coach Called Me Fat. I Didn't Even See It",
       "publishedAt": "2026-12-17T12:05:11Z",
       "thumbnail": "thumbs/hb8oFNqoQpg.jpg",
-      "views": 209,
+      "views": 280,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 21
@@ -481,7 +485,7 @@
       "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
       "publishedAt": "2026-12-16T16:00:28Z",
       "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
-      "views": 33,
+      "views": 37,
       "likes": 1,
       "comments": 1,
       "durationSeconds": 923
@@ -491,7 +495,7 @@
       "title": "\"I'm Not a Natural.\" Natural Is a B.S. Word",
       "publishedAt": "2026-12-16T14:04:44Z",
       "thumbnail": "thumbs/5Y_8aak8HaM.jpg",
-      "views": 150,
+      "views": 151,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 32
@@ -511,7 +515,7 @@
       "title": "Brown & Asian Men: Make Her Ask This One Question",
       "publishedAt": "2026-12-15T17:15:33Z",
       "thumbnail": "thumbs/_GqOoyVYEtY.jpg",
-      "views": 511,
+      "views": 510,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 55
@@ -521,7 +525,7 @@
       "title": "5 Years of Quitting. Now 97 Days in a Row",
       "publishedAt": "2026-12-15T12:05:38Z",
       "thumbnail": "thumbs/THkG7pGscB0.jpg",
-      "views": 997,
+      "views": 998,
       "likes": 6,
       "comments": 0,
       "durationSeconds": 23
@@ -531,7 +535,7 @@
       "title": "She Offered the Meetup. He Sent a Thumbs-Up",
       "publishedAt": "2026-12-15T09:08:06Z",
       "thumbnail": "thumbs/mmncSMysnuQ.jpg",
-      "views": 562,
+      "views": 561,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 29
@@ -561,7 +565,7 @@
       "title": "1,000 Approaches, Almost Nothing. Then 15 Instant Dates in 54 Nights",
       "publishedAt": "2026-12-14T16:00:24Z",
       "thumbnail": "thumbs/5G40VG8YnMs.jpg",
-      "views": 513,
+      "views": 515,
       "likes": 5,
       "comments": 1,
       "durationSeconds": 452
@@ -581,7 +585,7 @@
       "title": "Good Looks, a Hot Table in New York. Still Just Watching Everyone Walk By",
       "publishedAt": "2026-12-13T16:00:08Z",
       "thumbnail": "thumbs/yiQ4Ty0MaqE.jpg",
-      "views": 72,
+      "views": 73,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 213
@@ -592,8 +596,8 @@
     "title": "\"1-2 Negligible Likes Here and There.\" Week One on His New Profile: 4 Dates Booked",
     "publishedAt": "2026-12-18T16:00:20Z",
     "thumbnail": "thumbs/raSW2LXbNfI.jpg",
-    "views": 3,
-    "likes": 0,
+    "views": 36,
+    "likes": 2,
     "comments": 1,
     "durationSeconds": 417
   },
@@ -603,7 +607,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6669,
+      "views": 6675,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -633,7 +637,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1786,
+      "views": 1787,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -653,7 +657,7 @@
       "title": "Brown Men Must Take 3 STEPS To Win In Western Dating",
       "publishedAt": "2026-09-26T21:30:10Z",
       "thumbnail": "thumbs/GXwbtnKC8h0.jpg",
-      "views": 1688,
+      "views": 1689,
       "likes": 9,
       "comments": 2,
       "durationSeconds": 124

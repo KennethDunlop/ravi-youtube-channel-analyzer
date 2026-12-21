@@ -1,5 +1,5 @@
 {
-  "version": "1.188",
+  "version": "1.189",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 447,
+    "subscriberCount": 448,
     "videoCount": 287,
-    "channelViews": 136297,
+    "channelViews": 136385,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-20T19:00:37.243Z",
+    "lastUpdated": "2026-12-21T07:00:32.001Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -391,6 +391,10 @@
     {
       "date": "2026-12-20",
       "subscriberCount": 447
+    },
+    {
+      "date": "2026-12-21",
+      "subscriberCount": 448
     }
   ],
   "videos": [
@@ -399,8 +403,8 @@
       "title": "Years Without a Date. Week One on His New Profile: 4 Dates",
       "publishedAt": "2026-12-20T17:10:52Z",
       "thumbnail": "thumbs/zEWwsxkSOgk.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 13,
+      "likes": 1,
       "comments": 0,
       "durationSeconds": 42
     },
@@ -409,7 +413,7 @@
       "title": "She Matched the Bartender Over the Doctor. Here's Why",
       "publishedAt": "2026-12-20T14:04:17Z",
       "thumbnail": "thumbs/zxOa3kp-iqk.jpg",
-      "views": 3,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -419,7 +423,7 @@
       "title": "Same Bar. She Looked at the White Guy First. Here's Why",
       "publishedAt": "2026-12-20T12:03:20Z",
       "thumbnail": "thumbs/VtikqswUWqo.jpg",
-      "views": 7,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 36
@@ -429,7 +433,7 @@
       "title": "Photographers Didn't Work. Then 20–30 Matches a Day",
       "publishedAt": "2026-12-19T17:08:12Z",
       "thumbnail": "thumbs/lX8FZXnOeYk.jpg",
-      "views": 25,
+      "views": 41,
       "likes": 3,
       "comments": 0,
       "durationSeconds": 41
@@ -439,7 +443,7 @@
       "title": "She Invited Him to Her Party. He Replied 👍",
       "publishedAt": "2026-12-19T16:00:16Z",
       "thumbnail": "thumbs/Bbh4r-j06_Y.jpg",
-      "views": 20,
+      "views": 25,
       "likes": 1,
       "comments": 1,
       "durationSeconds": 194
@@ -449,7 +453,7 @@
       "title": "Date Booked for Saturday? Don't Go Quiet Till Then",
       "publishedAt": "2026-12-19T14:02:50Z",
       "thumbnail": "thumbs/7cefAkY7qmk.jpg",
-      "views": 12,
+      "views": 15,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 38
@@ -459,7 +463,7 @@
       "title": "So Many Messages I Hate It. Still Costing Me Dates",
       "publishedAt": "2026-12-19T12:02:28Z",
       "thumbnail": "thumbs/EWV8Cyd-cak.jpg",
-      "views": 20,
+      "views": 25,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 22
@@ -469,7 +473,7 @@
       "title": "Brown & Asian Men: Muscle Won't Save You",
       "publishedAt": "2026-12-18T17:07:59Z",
       "thumbnail": "thumbs/RyAiv6pJU0c.jpg",
-      "views": 135,
+      "views": 136,
       "likes": 1,
       "comments": 2,
       "durationSeconds": 52
@@ -479,7 +483,7 @@
       "title": "\"1-2 Negligible Likes Here and There.\" Week One on His New Profile: 4 Dates Booked",
       "publishedAt": "2026-12-18T16:00:20Z",
       "thumbnail": "thumbs/raSW2LXbNfI.jpg",
-      "views": 45,
+      "views": 47,
       "likes": 2,
       "comments": 1,
       "durationSeconds": 417
@@ -509,7 +513,7 @@
       "title": "Brown & Asian Men: Her Parents Would Pick You. That's the Problem",
       "publishedAt": "2026-12-17T17:07:55Z",
       "thumbnail": "thumbs/Hz4tJ2cFTdk.jpg",
-      "views": 261,
+      "views": 262,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 60
@@ -519,7 +523,7 @@
       "title": "I'm Cutting My Coaching Price by 75%. I Want Your Before and After",
       "publishedAt": "2026-12-17T16:00:03Z",
       "thumbnail": "thumbs/ll8YN9xjp9U.jpg",
-      "views": 57,
+      "views": 58,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 390
@@ -529,7 +533,7 @@
       "title": "Scared to Text Her Back. Now He's Setting Up Dates",
       "publishedAt": "2026-12-17T14:05:36Z",
       "thumbnail": "thumbs/RZrOeuGOG9g.jpg",
-      "views": 407,
+      "views": 408,
       "likes": 4,
       "comments": 0,
       "durationSeconds": 23
@@ -559,7 +563,7 @@
       "title": "I Was Housebound at 24 and a Virgin at 30. How I Rewired My Brain",
       "publishedAt": "2026-12-16T16:00:28Z",
       "thumbnail": "thumbs/nkIfCZ3UxbY.jpg",
-      "views": 38,
+      "views": 39,
       "likes": 1,
       "comments": 1,
       "durationSeconds": 923
@@ -600,7 +604,7 @@
     "title": "She Invited Him to Her Party. He Replied 👍",
     "publishedAt": "2026-12-19T16:00:16Z",
     "thumbnail": "thumbs/Bbh4r-j06_Y.jpg",
-    "views": 20,
+    "views": 25,
     "likes": 1,
     "comments": 1,
     "durationSeconds": 194
@@ -611,7 +615,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6694,
+      "views": 6704,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609

@@ -1,5 +1,5 @@
 {
-  "version": "1.196",
+  "version": "1.197",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 449,
+    "subscriberCount": 451,
     "videoCount": 299,
-    "channelViews": 138323,
+    "channelViews": 139374,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-24T19:00:31.102Z",
+    "lastUpdated": "2026-12-25T07:00:27.092Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -407,6 +407,10 @@
     {
       "date": "2026-12-24",
       "subscriberCount": 449
+    },
+    {
+      "date": "2026-12-25",
+      "subscriberCount": 451
     }
   ],
   "videos": [
@@ -415,8 +419,8 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 2,
-      "likes": 0,
+      "views": 113,
+      "likes": 1,
       "comments": 0,
       "durationSeconds": 33
     },
@@ -425,7 +429,7 @@
       "title": "The Funny Friend. The Doctor. Why She Casts You Early",
       "publishedAt": "2026-12-24T12:02:31Z",
       "thumbnail": "thumbs/PTKCygQKm7k.jpg",
-      "views": 409,
+      "views": 482,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 33
@@ -435,7 +439,7 @@
       "title": "\"Where Are You Really From?\" How to Answer It on a Date",
       "publishedAt": "2026-12-23T17:13:24Z",
       "thumbnail": "thumbs/Qg04rREpVA0.jpg",
-      "views": 100,
+      "views": 118,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 35
@@ -445,7 +449,7 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 65,
+      "views": 87,
       "likes": 1,
       "comments": 3,
       "durationSeconds": 575
@@ -455,7 +459,7 @@
       "title": "Quit After 2 Rejections? Write This Document First",
       "publishedAt": "2026-12-23T12:04:48Z",
       "thumbnail": "thumbs/PvWg75sS3bk.jpg",
-      "views": 103,
+      "views": 106,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 29
@@ -465,7 +469,7 @@
       "title": "5'5\" Indian Engineer. She Asked If He Was a Model",
       "publishedAt": "2026-12-22T17:08:02Z",
       "thumbnail": "thumbs/QPPcaNXhQpo.jpg",
-      "views": 322,
+      "views": 326,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 29
@@ -475,9 +479,9 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 773,
-      "likes": 7,
-      "comments": 3,
+      "views": 1100,
+      "likes": 9,
+      "comments": 7,
       "durationSeconds": 466
     },
     {
@@ -485,7 +489,7 @@
       "title": "Good at Everything Else. Dating Made Me Feel I Suck",
       "publishedAt": "2026-12-22T12:05:33Z",
       "thumbnail": "thumbs/N8-jwbNCjfE.jpg",
-      "views": 189,
+      "views": 191,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 23
@@ -505,7 +509,7 @@
       "title": "my client is better looking than me. dating coaches still couldn't help him",
       "publishedAt": "2026-12-21T16:00:16Z",
       "thumbnail": "thumbs/RRkd_oqoPq0.jpg",
-      "views": 94,
+      "views": 112,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 291
@@ -565,7 +569,7 @@
       "title": "Photographers Didn't Work. Then 20–30 Matches a Day",
       "publishedAt": "2026-12-19T17:08:12Z",
       "thumbnail": "thumbs/lX8FZXnOeYk.jpg",
-      "views": 41,
+      "views": 42,
       "likes": 3,
       "comments": 0,
       "durationSeconds": 41
@@ -575,7 +579,7 @@
       "title": "she invited him to her party. his reply killed it",
       "publishedAt": "2026-12-19T16:00:16Z",
       "thumbnail": "thumbs/Bbh4r-j06_Y.jpg",
-      "views": 76,
+      "views": 77,
       "likes": 1,
       "comments": 1,
       "durationSeconds": 194
@@ -616,7 +620,7 @@
     "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
     "publishedAt": "2026-12-23T16:00:16Z",
     "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-    "views": 65,
+    "views": 87,
     "likes": 1,
     "comments": 3,
     "durationSeconds": 575
@@ -627,7 +631,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6748,
+      "views": 6764,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -657,7 +661,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1792,
+      "views": 1791,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -667,7 +671,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1757,
+      "views": 1760,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349

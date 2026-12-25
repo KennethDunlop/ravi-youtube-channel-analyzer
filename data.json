@@ -1,5 +1,5 @@
 {
-  "version": "1.197",
+  "version": "1.198",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 451,
-    "videoCount": 299,
-    "channelViews": 139374,
+    "subscriberCount": 452,
+    "videoCount": 300,
+    "channelViews": 139800,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-25T07:00:27.092Z",
+    "lastUpdated": "2026-12-25T19:01:05.904Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -410,17 +410,27 @@
     },
     {
       "date": "2026-12-25",
-      "subscriberCount": 451
+      "subscriberCount": 452
     }
   ],
   "videos": [
+    {
+      "id": "GKeFOzWKHms",
+      "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
+      "publishedAt": "2026-12-25T17:08:51Z",
+      "thumbnail": "thumbs/GKeFOzWKHms.jpg",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 36
+    },
     {
       "id": "xxzPCL-L7p0",
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 113,
-      "likes": 1,
+      "views": 192,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 33
     },
@@ -429,7 +439,7 @@
       "title": "The Funny Friend. The Doctor. Why She Casts You Early",
       "publishedAt": "2026-12-24T12:02:31Z",
       "thumbnail": "thumbs/PTKCygQKm7k.jpg",
-      "views": 482,
+      "views": 508,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 33
@@ -439,7 +449,7 @@
       "title": "\"Where Are You Really From?\" How to Answer It on a Date",
       "publishedAt": "2026-12-23T17:13:24Z",
       "thumbnail": "thumbs/Qg04rREpVA0.jpg",
-      "views": 118,
+      "views": 125,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 35
@@ -449,8 +459,8 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 87,
-      "likes": 1,
+      "views": 196,
+      "likes": 2,
       "comments": 3,
       "durationSeconds": 575
     },
@@ -459,7 +469,7 @@
       "title": "Quit After 2 Rejections? Write This Document First",
       "publishedAt": "2026-12-23T12:04:48Z",
       "thumbnail": "thumbs/PvWg75sS3bk.jpg",
-      "views": 106,
+      "views": 110,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 29
@@ -469,7 +479,7 @@
       "title": "5'5\" Indian Engineer. She Asked If He Was a Model",
       "publishedAt": "2026-12-22T17:08:02Z",
       "thumbnail": "thumbs/QPPcaNXhQpo.jpg",
-      "views": 326,
+      "views": 328,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 29
@@ -479,9 +489,9 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1100,
-      "likes": 9,
-      "comments": 7,
+      "views": 1365,
+      "likes": 11,
+      "comments": 10,
       "durationSeconds": 466
     },
     {
@@ -489,7 +499,7 @@
       "title": "Good at Everything Else. Dating Made Me Feel I Suck",
       "publishedAt": "2026-12-22T12:05:33Z",
       "thumbnail": "thumbs/N8-jwbNCjfE.jpg",
-      "views": 191,
+      "views": 194,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 23
@@ -509,7 +519,7 @@
       "title": "my client is better looking than me. dating coaches still couldn't help him",
       "publishedAt": "2026-12-21T16:00:16Z",
       "thumbnail": "thumbs/RRkd_oqoPq0.jpg",
-      "views": 112,
+      "views": 113,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 291
@@ -603,16 +613,6 @@
       "likes": 0,
       "comments": 0,
       "durationSeconds": 22
-    },
-    {
-      "id": "RyAiv6pJU0c",
-      "title": "Brown & Asian Men: Muscle Won't Save You",
-      "publishedAt": "2026-12-18T17:07:59Z",
-      "thumbnail": "thumbs/RyAiv6pJU0c.jpg",
-      "views": 136,
-      "likes": 1,
-      "comments": 2,
-      "durationSeconds": 52
     }
   ],
   "longform": {
@@ -620,8 +620,8 @@
     "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
     "publishedAt": "2026-12-23T16:00:16Z",
     "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-    "views": 87,
-    "likes": 1,
+    "views": 196,
+    "likes": 2,
     "comments": 3,
     "durationSeconds": 575
   },
@@ -631,7 +631,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6764,
+      "views": 6776,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -651,7 +651,7 @@
       "title": "Average Looking Brown Men Will Fat At Dating (Unless They Do THIS)",
       "publishedAt": "2026-09-16T09:56:45Z",
       "thumbnail": "thumbs/ep_Z8SeN4TI.jpg",
-      "views": 1873,
+      "views": 1874,
       "likes": 25,
       "comments": 3,
       "durationSeconds": 78
@@ -661,7 +661,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1791,
+      "views": 1794,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -671,7 +671,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1760,
+      "views": 1763,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -797,6 +797,16 @@
       "durationSeconds": 16
     },
     {
+      "id": "t-LRK3acKS8",
+      "title": "to every man in his 20s or 30s who's never had a girlfriend",
+      "publishedAt": "2026-12-22T16:00:05Z",
+      "thumbnail": "thumbs/t-LRK3acKS8.jpg",
+      "views": 1365,
+      "likes": 11,
+      "comments": 10,
+      "durationSeconds": 466
+    },
+    {
       "id": "ykzC5Eczksw",
       "title": "Why Can’t I Just Be Present?",
       "publishedAt": "2025-05-08T13:14:47Z",
@@ -815,16 +825,6 @@
       "likes": 8,
       "comments": 0,
       "durationSeconds": 50
-    },
-    {
-      "id": "obaeZPGgVrQ",
-      "title": "Brown Men Ruin Their Dates (Unless They Do This)",
-      "publishedAt": "2026-09-11T13:10:27Z",
-      "thumbnail": "thumbs/obaeZPGgVrQ.jpg",
-      "views": 1342,
-      "likes": 19,
-      "comments": 2,
-      "durationSeconds": 55
     }
   ],
   "knownThumbIds": [
@@ -1003,6 +1003,7 @@
     "EfzHXvrvbZg",
     "PvWg75sS3bk",
     "xxzPCL-L7p0",
-    "PTKCygQKm7k"
+    "PTKCygQKm7k",
+    "GKeFOzWKHms"
   ]
 }

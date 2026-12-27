@@ -1,5 +1,5 @@
 {
-  "version": "1.201",
+  "version": "1.202",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 453,
-    "videoCount": 302,
-    "channelViews": 141597,
+    "videoCount": 304,
+    "channelViews": 141941,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-27T07:01:04.575Z",
+    "lastUpdated": "2026-12-27T19:01:06.456Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -423,11 +423,31 @@
   ],
   "videos": [
     {
+      "id": "M053vBtXNwU",
+      "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
+      "publishedAt": "2026-12-27T17:08:05Z",
+      "thumbnail": "thumbs/M053vBtXNwU.jpg",
+      "views": 28,
+      "likes": 1,
+      "comments": 0,
+      "durationSeconds": 40
+    },
+    {
+      "id": "vkPIUJIBdjg",
+      "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
+      "publishedAt": "2026-12-27T12:02:26Z",
+      "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
+      "views": 236,
+      "likes": 2,
+      "comments": 0,
+      "durationSeconds": 34
+    },
+    {
       "id": "babOko7jZOE",
       "title": "Be the Exception: What She Reads Before Your Face",
       "publishedAt": "2026-12-26T17:05:11Z",
       "thumbnail": "thumbs/babOko7jZOE.jpg",
-      "views": 785,
+      "views": 880,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 29
@@ -437,7 +457,7 @@
       "title": "Stop Opening With \"How Was Your Weekend?\"",
       "publishedAt": "2026-12-26T12:03:18Z",
       "thumbnail": "thumbs/RRq5re1UhKk.jpg",
-      "views": 89,
+      "views": 120,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -447,7 +467,7 @@
       "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
       "publishedAt": "2026-12-25T17:08:51Z",
       "thumbnail": "thumbs/GKeFOzWKHms.jpg",
-      "views": 151,
+      "views": 183,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 36
@@ -457,7 +477,7 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 230,
+      "views": 232,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 33
@@ -477,7 +497,7 @@
       "title": "\"Where Are You Really From?\" How to Answer It on a Date",
       "publishedAt": "2026-12-23T17:13:24Z",
       "thumbnail": "thumbs/Qg04rREpVA0.jpg",
-      "views": 127,
+      "views": 129,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 35
@@ -487,9 +507,9 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 463,
+      "views": 467,
       "likes": 3,
-      "comments": 4,
+      "comments": 5,
       "durationSeconds": 575
     },
     {
@@ -497,7 +517,7 @@
       "title": "Quit After 2 Rejections? Write This Document First",
       "publishedAt": "2026-12-23T12:04:48Z",
       "thumbnail": "thumbs/PvWg75sS3bk.jpg",
-      "views": 119,
+      "views": 121,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 29
@@ -517,7 +537,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1554,
+      "views": 1562,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466
@@ -601,26 +621,6 @@
       "likes": 0,
       "comments": 0,
       "durationSeconds": 36
-    },
-    {
-      "id": "lX8FZXnOeYk",
-      "title": "Photographers Didn't Work. Then 20–30 Matches a Day",
-      "publishedAt": "2026-12-19T17:08:12Z",
-      "thumbnail": "thumbs/lX8FZXnOeYk.jpg",
-      "views": 42,
-      "likes": 3,
-      "comments": 0,
-      "durationSeconds": 41
-    },
-    {
-      "id": "Bbh4r-j06_Y",
-      "title": "she invited him to her party. his reply killed it",
-      "publishedAt": "2026-12-19T16:00:16Z",
-      "thumbnail": "thumbs/Bbh4r-j06_Y.jpg",
-      "views": 78,
-      "likes": 1,
-      "comments": 1,
-      "durationSeconds": 194
     }
   ],
   "longform": {
@@ -628,9 +628,9 @@
     "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
     "publishedAt": "2026-12-23T16:00:16Z",
     "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-    "views": 463,
+    "views": 467,
     "likes": 3,
-    "comments": 4,
+    "comments": 5,
     "durationSeconds": 575
   },
   "popularVideos": [
@@ -639,7 +639,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6808,
+      "views": 6817,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -739,7 +739,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1554,
+      "views": 1562,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466
@@ -1014,6 +1014,8 @@
     "PTKCygQKm7k",
     "GKeFOzWKHms",
     "babOko7jZOE",
-    "RRq5re1UhKk"
+    "RRq5re1UhKk",
+    "M053vBtXNwU",
+    "vkPIUJIBdjg"
   ]
 }

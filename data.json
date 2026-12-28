@@ -1,5 +1,5 @@
 {
-  "version": "1.202",
+  "version": "1.203",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 453,
+    "subscriberCount": 455,
     "videoCount": 304,
-    "channelViews": 141941,
+    "channelViews": 142729,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-27T19:01:06.456Z",
+    "lastUpdated": "2026-12-28T07:01:02.816Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -419,6 +419,10 @@
     {
       "date": "2026-12-27",
       "subscriberCount": 453
+    },
+    {
+      "date": "2026-12-28",
+      "subscriberCount": 455
     }
   ],
   "videos": [
@@ -427,7 +431,7 @@
       "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
       "publishedAt": "2026-12-27T17:08:05Z",
       "thumbnail": "thumbs/M053vBtXNwU.jpg",
-      "views": 28,
+      "views": 249,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 40
@@ -437,7 +441,7 @@
       "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
       "publishedAt": "2026-12-27T12:02:26Z",
       "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
-      "views": 236,
+      "views": 471,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 34
@@ -447,8 +451,8 @@
       "title": "Be the Exception: What She Reads Before Your Face",
       "publishedAt": "2026-12-26T17:05:11Z",
       "thumbnail": "thumbs/babOko7jZOE.jpg",
-      "views": 880,
-      "likes": 1,
+      "views": 911,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 29
     },
@@ -457,7 +461,7 @@
       "title": "Stop Opening With \"How Was Your Weekend?\"",
       "publishedAt": "2026-12-26T12:03:18Z",
       "thumbnail": "thumbs/RRq5re1UhKk.jpg",
-      "views": 120,
+      "views": 130,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -467,7 +471,7 @@
       "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
       "publishedAt": "2026-12-25T17:08:51Z",
       "thumbnail": "thumbs/GKeFOzWKHms.jpg",
-      "views": 183,
+      "views": 187,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 36
@@ -477,7 +481,7 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 232,
+      "views": 233,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 33
@@ -487,7 +491,7 @@
       "title": "The Funny Friend. The Doctor. Why She Casts You Early",
       "publishedAt": "2026-12-24T12:02:31Z",
       "thumbnail": "thumbs/PTKCygQKm7k.jpg",
-      "views": 531,
+      "views": 534,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 33
@@ -507,7 +511,7 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 467,
+      "views": 466,
       "likes": 3,
       "comments": 5,
       "durationSeconds": 575
@@ -517,7 +521,7 @@
       "title": "Quit After 2 Rejections? Write This Document First",
       "publishedAt": "2026-12-23T12:04:48Z",
       "thumbnail": "thumbs/PvWg75sS3bk.jpg",
-      "views": 121,
+      "views": 120,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 29
@@ -537,7 +541,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1562,
+      "views": 1561,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466
@@ -577,7 +581,7 @@
       "title": "Before You Say Hello, She's Guessed 3 Things About You",
       "publishedAt": "2026-12-21T14:05:28Z",
       "thumbnail": "thumbs/9CGyJcE7D0Q.jpg",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -628,7 +632,7 @@
     "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
     "publishedAt": "2026-12-23T16:00:16Z",
     "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-    "views": 467,
+    "views": 466,
     "likes": 3,
     "comments": 5,
     "durationSeconds": 575
@@ -639,7 +643,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6817,
+      "views": 6833,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -679,7 +683,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1766,
+      "views": 1767,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -739,7 +743,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1562,
+      "views": 1561,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466

@@ -1,5 +1,5 @@
 {
-  "version": "1.205",
+  "version": "1.206",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 458,
-    "videoCount": 307,
-    "channelViews": 143470,
+    "subscriberCount": 463,
+    "videoCount": 308,
+    "channelViews": 143913,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-29T07:01:03.119Z",
+    "lastUpdated": "2026-12-29T19:00:23.747Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -426,16 +426,26 @@
     },
     {
       "date": "2026-12-29",
-      "subscriberCount": 458
+      "subscriberCount": 463
     }
   ],
   "videos": [
+    {
+      "id": "w7BQ9yP9xP0",
+      "title": "Salsa Classes, Meetups, Other Coaches. He Was Still Single",
+      "publishedAt": "2026-12-29T17:08:20Z",
+      "thumbnail": "thumbs/w7BQ9yP9xP0.jpg",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 25
+    },
     {
       "id": "FFr06eTNgSE",
       "title": "My Hinge in London: 6 Months for 1 Match. What She Saw",
       "publishedAt": "2026-12-28T17:12:20Z",
       "thumbnail": "thumbs/FFr06eTNgSE.jpg",
-      "views": 104,
+      "views": 144,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -445,8 +455,8 @@
       "title": "i still remember how women used to look at me",
       "publishedAt": "2026-12-28T16:00:12Z",
       "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-      "views": 29,
-      "likes": 1,
+      "views": 625,
+      "likes": 6,
       "comments": 1,
       "durationSeconds": 357
     },
@@ -455,7 +465,7 @@
       "title": "The 5-Minute Exercise He Does Once a Day",
       "publishedAt": "2026-12-28T12:05:38Z",
       "thumbnail": "thumbs/C5xJBRJCOBk.jpg",
-      "views": 341,
+      "views": 408,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 29
@@ -465,7 +475,7 @@
       "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
       "publishedAt": "2026-12-27T17:08:05Z",
       "thumbnail": "thumbs/M053vBtXNwU.jpg",
-      "views": 268,
+      "views": 278,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 40
@@ -475,7 +485,7 @@
       "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
       "publishedAt": "2026-12-27T12:02:26Z",
       "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
-      "views": 629,
+      "views": 655,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 34
@@ -495,7 +505,7 @@
       "title": "Stop Opening With \"How Was Your Weekend?\"",
       "publishedAt": "2026-12-26T12:03:18Z",
       "thumbnail": "thumbs/RRq5re1UhKk.jpg",
-      "views": 137,
+      "views": 138,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -505,7 +515,7 @@
       "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
       "publishedAt": "2026-12-25T17:08:51Z",
       "thumbnail": "thumbs/GKeFOzWKHms.jpg",
-      "views": 188,
+      "views": 189,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 36
@@ -515,7 +525,7 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 227,
+      "views": 228,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 33
@@ -575,8 +585,8 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1566,
-      "likes": 11,
+      "views": 1581,
+      "likes": 12,
       "comments": 17,
       "durationSeconds": 466
     },
@@ -605,7 +615,7 @@
       "title": "my client is better looking than me. dating coaches still couldn't help him",
       "publishedAt": "2026-12-21T16:00:16Z",
       "thumbnail": "thumbs/RRkd_oqoPq0.jpg",
-      "views": 120,
+      "views": 122,
       "likes": 0,
       "comments": 1,
       "durationSeconds": 291
@@ -619,16 +629,6 @@
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
-    },
-    {
-      "id": "aV6i-8Q1Q-o",
-      "title": "Keep Putting Dating Off? Do This for One Day",
-      "publishedAt": "2026-12-21T12:05:41Z",
-      "thumbnail": "thumbs/aV6i-8Q1Q-o.jpg",
-      "views": 93,
-      "likes": 0,
-      "comments": 0,
-      "durationSeconds": 27
     }
   ],
   "longform": {
@@ -636,8 +636,8 @@
     "title": "i still remember how women used to look at me",
     "publishedAt": "2026-12-28T16:00:12Z",
     "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-    "views": 29,
-    "likes": 1,
+    "views": 625,
+    "likes": 6,
     "comments": 1,
     "durationSeconds": 357
   },
@@ -647,7 +647,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6847,
+      "views": 6860,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -667,7 +667,7 @@
       "title": "Average Looking Brown Men Will Fat At Dating (Unless They Do THIS)",
       "publishedAt": "2026-09-16T09:56:45Z",
       "thumbnail": "thumbs/ep_Z8SeN4TI.jpg",
-      "views": 1874,
+      "views": 1875,
       "likes": 25,
       "comments": 3,
       "durationSeconds": 78
@@ -677,7 +677,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1799,
+      "views": 1802,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -687,7 +687,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1768,
+      "views": 1775,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -717,7 +717,7 @@
       "title": "Do Passport Bros Regret Living The  Laptop Lifestyle & Working On Skills With Girls?",
       "publishedAt": "2026-02-21T02:09:23Z",
       "thumbnail": "thumbs/dKGZva_EwUo.jpg",
-      "views": 1627,
+      "views": 1628,
       "likes": 8,
       "comments": 1,
       "durationSeconds": 19
@@ -733,6 +733,16 @@
       "durationSeconds": 419
     },
     {
+      "id": "t-LRK3acKS8",
+      "title": "to every man in his 20s or 30s who's never had a girlfriend",
+      "publishedAt": "2026-12-22T16:00:05Z",
+      "thumbnail": "thumbs/t-LRK3acKS8.jpg",
+      "views": 1581,
+      "likes": 12,
+      "comments": 17,
+      "durationSeconds": 466
+    },
+    {
       "id": "nztIZ0n7530",
       "title": "If You Freeze Socially, It’s Not A Confidence Problem",
       "publishedAt": "2026-01-06T22:11:46Z",
@@ -743,21 +753,11 @@
       "durationSeconds": 15
     },
     {
-      "id": "t-LRK3acKS8",
-      "title": "to every man in his 20s or 30s who's never had a girlfriend",
-      "publishedAt": "2026-12-22T16:00:05Z",
-      "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1566,
-      "likes": 11,
-      "comments": 17,
-      "durationSeconds": 466
-    },
-    {
       "id": "CXgxvfG-2Xc",
       "title": "Why Women Instantly Feel the Difference in a Man’s Behavior — High-Value vs Low-Value",
       "publishedAt": "2025-12-27T17:03:17Z",
       "thumbnail": "thumbs/CXgxvfG-2Xc.jpg",
-      "views": 1504,
+      "views": 1505,
       "likes": 28,
       "comments": 13,
       "durationSeconds": 570
@@ -1027,6 +1027,7 @@
     "vkPIUJIBdjg",
     "FFr06eTNgSE",
     "WG4NtC2EbKQ",
-    "C5xJBRJCOBk"
+    "C5xJBRJCOBk",
+    "w7BQ9yP9xP0"
   ]
 }

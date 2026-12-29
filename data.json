@@ -1,5 +1,5 @@
 {
-  "version": "1.204",
+  "version": "1.205",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
-    "subscriberCount": 457,
+    "subscriberCount": 458,
     "videoCount": 307,
-    "channelViews": 142972,
+    "channelViews": 143470,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-28T19:01:09.075Z",
+    "lastUpdated": "2026-12-29T07:01:03.119Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -423,6 +423,10 @@
     {
       "date": "2026-12-28",
       "subscriberCount": 457
+    },
+    {
+      "date": "2026-12-29",
+      "subscriberCount": 458
     }
   ],
   "videos": [
@@ -431,7 +435,7 @@
       "title": "My Hinge in London: 6 Months for 1 Match. What She Saw",
       "publishedAt": "2026-12-28T17:12:20Z",
       "thumbnail": "thumbs/FFr06eTNgSE.jpg",
-      "views": 2,
+      "views": 104,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -441,8 +445,8 @@
       "title": "i still remember how women used to look at me",
       "publishedAt": "2026-12-28T16:00:12Z",
       "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-      "views": 5,
-      "likes": 0,
+      "views": 29,
+      "likes": 1,
       "comments": 1,
       "durationSeconds": 357
     },
@@ -451,8 +455,8 @@
       "title": "The 5-Minute Exercise He Does Once a Day",
       "publishedAt": "2026-12-28T12:05:38Z",
       "thumbnail": "thumbs/C5xJBRJCOBk.jpg",
-      "views": 213,
-      "likes": 4,
+      "views": 341,
+      "likes": 5,
       "comments": 0,
       "durationSeconds": 29
     },
@@ -461,7 +465,7 @@
       "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
       "publishedAt": "2026-12-27T17:08:05Z",
       "thumbnail": "thumbs/M053vBtXNwU.jpg",
-      "views": 254,
+      "views": 268,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 40
@@ -471,7 +475,7 @@
       "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
       "publishedAt": "2026-12-27T12:02:26Z",
       "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
-      "views": 574,
+      "views": 629,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 34
@@ -501,7 +505,7 @@
       "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
       "publishedAt": "2026-12-25T17:08:51Z",
       "thumbnail": "thumbs/GKeFOzWKHms.jpg",
-      "views": 187,
+      "views": 188,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 36
@@ -511,7 +515,7 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 233,
+      "views": 227,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 33
@@ -521,7 +525,7 @@
       "title": "The Funny Friend. The Doctor. Why She Casts You Early",
       "publishedAt": "2026-12-24T12:02:31Z",
       "thumbnail": "thumbs/PTKCygQKm7k.jpg",
-      "views": 534,
+      "views": 532,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 33
@@ -541,7 +545,7 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 467,
+      "views": 468,
       "likes": 3,
       "comments": 5,
       "durationSeconds": 575
@@ -571,7 +575,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1564,
+      "views": 1566,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466
@@ -632,8 +636,8 @@
     "title": "i still remember how women used to look at me",
     "publishedAt": "2026-12-28T16:00:12Z",
     "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-    "views": 5,
-    "likes": 0,
+    "views": 29,
+    "likes": 1,
     "comments": 1,
     "durationSeconds": 357
   },
@@ -643,7 +647,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6841,
+      "views": 6847,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -743,7 +747,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1564,
+      "views": 1566,
       "likes": 11,
       "comments": 17,
       "durationSeconds": 466

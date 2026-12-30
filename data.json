@@ -1,5 +1,5 @@
 {
-  "version": "1.207",
+  "version": "1.208",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -8,10 +8,10 @@
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@naturallymagneticmen",
     "subscriberCount": 463,
-    "videoCount": 308,
-    "channelViews": 144737,
+    "videoCount": 310,
+    "channelViews": 145176,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-30T07:00:31.963Z",
+    "lastUpdated": "2026-12-30T19:00:34.791Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -435,11 +435,31 @@
   ],
   "videos": [
     {
+      "id": "XUyWLoxjEgo",
+      "title": "Losing Your Hair? It's Not Why the Dating Apps Went Quiet",
+      "publishedAt": "2026-12-30T17:12:53Z",
+      "thumbnail": "thumbs/XUyWLoxjEgo.jpg",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 38
+    },
+    {
+      "id": "Hj22p9KUWU4",
+      "title": "Friend-Zoned Again? She Doesn't See You That Way. Yet",
+      "publishedAt": "2026-12-30T12:03:34Z",
+      "thumbnail": "thumbs/Hj22p9KUWU4.jpg",
+      "views": 104,
+      "likes": 0,
+      "comments": 0,
+      "durationSeconds": 33
+    },
+    {
       "id": "w7BQ9yP9xP0",
       "title": "Salsa Classes, Meetups, Other Coaches. He Was Still Single",
       "publishedAt": "2026-12-29T17:08:20Z",
       "thumbnail": "thumbs/w7BQ9yP9xP0.jpg",
-      "views": 77,
+      "views": 93,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 25
@@ -449,7 +469,7 @@
       "title": "My Hinge in London: 6 Months for 1 Match. What She Saw",
       "publishedAt": "2026-12-28T17:12:20Z",
       "thumbnail": "thumbs/FFr06eTNgSE.jpg",
-      "views": 188,
+      "views": 196,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -459,8 +479,8 @@
       "title": "i still remember how women used to look at me",
       "publishedAt": "2026-12-28T16:00:12Z",
       "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-      "views": 894,
-      "likes": 7,
+      "views": 1369,
+      "likes": 8,
       "comments": 1,
       "durationSeconds": 357
     },
@@ -469,7 +489,7 @@
       "title": "The 5-Minute Exercise He Does Once a Day",
       "publishedAt": "2026-12-28T12:05:38Z",
       "thumbnail": "thumbs/C5xJBRJCOBk.jpg",
-      "views": 432,
+      "views": 435,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 29
@@ -479,7 +499,7 @@
       "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
       "publishedAt": "2026-12-27T17:08:05Z",
       "thumbnail": "thumbs/M053vBtXNwU.jpg",
-      "views": 278,
+      "views": 280,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 40
@@ -489,7 +509,7 @@
       "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
       "publishedAt": "2026-12-27T12:02:26Z",
       "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
-      "views": 656,
+      "views": 660,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 34
@@ -559,7 +579,7 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 470,
+      "views": 471,
       "likes": 3,
       "comments": 5,
       "durationSeconds": 575
@@ -589,7 +609,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1586,
+      "views": 1598,
       "likes": 12,
       "comments": 17,
       "durationSeconds": 466
@@ -613,26 +633,6 @@
       "likes": 4,
       "comments": 0,
       "durationSeconds": 42
-    },
-    {
-      "id": "RRkd_oqoPq0",
-      "title": "my client is better looking than me. dating coaches still couldn't help him",
-      "publishedAt": "2026-12-21T16:00:16Z",
-      "thumbnail": "thumbs/RRkd_oqoPq0.jpg",
-      "views": 123,
-      "likes": 0,
-      "comments": 1,
-      "durationSeconds": 291
-    },
-    {
-      "id": "9CGyJcE7D0Q",
-      "title": "Before You Say Hello, She's Guessed 3 Things About You",
-      "publishedAt": "2026-12-21T14:05:28Z",
-      "thumbnail": "thumbs/9CGyJcE7D0Q.jpg",
-      "views": 63,
-      "likes": 0,
-      "comments": 0,
-      "durationSeconds": 40
     }
   ],
   "longform": {
@@ -640,8 +640,8 @@
     "title": "i still remember how women used to look at me",
     "publishedAt": "2026-12-28T16:00:12Z",
     "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-    "views": 894,
-    "likes": 7,
+    "views": 1369,
+    "likes": 8,
     "comments": 1,
     "durationSeconds": 357
   },
@@ -651,7 +651,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6874,
+      "views": 6888,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -671,7 +671,7 @@
       "title": "Average Looking Brown Men Will Fat At Dating (Unless They Do THIS)",
       "publishedAt": "2026-09-16T09:56:45Z",
       "thumbnail": "thumbs/ep_Z8SeN4TI.jpg",
-      "views": 1875,
+      "views": 1876,
       "likes": 25,
       "comments": 3,
       "durationSeconds": 78
@@ -681,7 +681,7 @@
       "title": "Asking Girls In NYC The Real Reason Women Lose Interest in Men",
       "publishedAt": "2026-04-15T21:50:34Z",
       "thumbnail": "thumbs/OdU7SQEZeK4.jpg",
-      "views": 1804,
+      "views": 1806,
       "likes": 14,
       "comments": 8,
       "durationSeconds": 239
@@ -741,7 +741,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1586,
+      "views": 1598,
       "likes": 12,
       "comments": 17,
       "durationSeconds": 466
@@ -827,6 +827,16 @@
       "durationSeconds": 16
     },
     {
+      "id": "WG4NtC2EbKQ",
+      "title": "i still remember how women used to look at me",
+      "publishedAt": "2026-12-28T16:00:12Z",
+      "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
+      "views": 1369,
+      "likes": 8,
+      "comments": 1,
+      "durationSeconds": 357
+    },
+    {
       "id": "ykzC5Eczksw",
       "title": "Why Can’t I Just Be Present?",
       "publishedAt": "2025-05-08T13:14:47Z",
@@ -835,16 +845,6 @@
       "likes": 7,
       "comments": 0,
       "durationSeconds": 55
-    },
-    {
-      "id": "l0K20G1sB6E",
-      "title": "Brown Men Should NOT Say This When Theyre Dating",
-      "publishedAt": "2026-09-10T19:07:04Z",
-      "thumbnail": "thumbs/l0K20G1sB6E.jpg",
-      "views": 1345,
-      "likes": 8,
-      "comments": 0,
-      "durationSeconds": 50
     }
   ],
   "knownThumbIds": [
@@ -1032,6 +1032,8 @@
     "FFr06eTNgSE",
     "WG4NtC2EbKQ",
     "C5xJBRJCOBk",
-    "w7BQ9yP9xP0"
+    "w7BQ9yP9xP0",
+    "XUyWLoxjEgo",
+    "Hj22p9KUWU4"
   ]
 }

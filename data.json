@@ -1,5 +1,5 @@
 {
-  "version": "1.208",
+  "version": "1.209",
   "meta": {
     "channelTitle": "Naturally Magnetic Men",
     "channelId": "UCp1RORm-FhxPc3mHVJus85Q",
@@ -11,7 +11,7 @@
     "videoCount": 310,
     "channelViews": 145176,
     "channelCreatedAt": "2024-10-07T20:03:53.930963Z",
-    "lastUpdated": "2026-12-30T19:00:34.791Z",
+    "lastUpdated": "2026-12-31T07:00:41.271Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 754,
@@ -431,6 +431,10 @@
     {
       "date": "2026-12-30",
       "subscriberCount": 463
+    },
+    {
+      "date": "2026-12-31",
+      "subscriberCount": 463
     }
   ],
   "videos": [
@@ -439,7 +443,7 @@
       "title": "Losing Your Hair? It's Not Why the Dating Apps Went Quiet",
       "publishedAt": "2026-12-30T17:12:53Z",
       "thumbnail": "thumbs/XUyWLoxjEgo.jpg",
-      "views": 1,
+      "views": 49,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 38
@@ -449,8 +453,8 @@
       "title": "Friend-Zoned Again? She Doesn't See You That Way. Yet",
       "publishedAt": "2026-12-30T12:03:34Z",
       "thumbnail": "thumbs/Hj22p9KUWU4.jpg",
-      "views": 104,
-      "likes": 0,
+      "views": 155,
+      "likes": 2,
       "comments": 0,
       "durationSeconds": 33
     },
@@ -459,7 +463,7 @@
       "title": "Salsa Classes, Meetups, Other Coaches. He Was Still Single",
       "publishedAt": "2026-12-29T17:08:20Z",
       "thumbnail": "thumbs/w7BQ9yP9xP0.jpg",
-      "views": 93,
+      "views": 97,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 25
@@ -469,7 +473,7 @@
       "title": "My Hinge in London: 6 Months for 1 Match. What She Saw",
       "publishedAt": "2026-12-28T17:12:20Z",
       "thumbnail": "thumbs/FFr06eTNgSE.jpg",
-      "views": 196,
+      "views": 206,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 31
@@ -479,7 +483,7 @@
       "title": "i still remember how women used to look at me",
       "publishedAt": "2026-12-28T16:00:12Z",
       "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-      "views": 1369,
+      "views": 1585,
       "likes": 8,
       "comments": 1,
       "durationSeconds": 357
@@ -489,7 +493,7 @@
       "title": "The 5-Minute Exercise He Does Once a Day",
       "publishedAt": "2026-12-28T12:05:38Z",
       "thumbnail": "thumbs/C5xJBRJCOBk.jpg",
-      "views": 435,
+      "views": 438,
       "likes": 5,
       "comments": 0,
       "durationSeconds": 29
@@ -499,7 +503,7 @@
       "title": "5'5\" Indian Guy vs Tall White Friend: One Month of Numbers",
       "publishedAt": "2026-12-27T17:08:05Z",
       "thumbnail": "thumbs/M053vBtXNwU.jpg",
-      "views": 280,
+      "views": 285,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 40
@@ -509,7 +513,7 @@
       "title": "I Did 50 Approaches a Day. He Did 5 and Got the Dates",
       "publishedAt": "2026-12-27T12:02:26Z",
       "thumbnail": "thumbs/vkPIUJIBdjg.jpg",
-      "views": 660,
+      "views": 666,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 34
@@ -519,7 +523,7 @@
       "title": "Be the Exception: What She Reads Before Your Face",
       "publishedAt": "2026-12-26T17:05:11Z",
       "thumbnail": "thumbs/babOko7jZOE.jpg",
-      "views": 988,
+      "views": 990,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 29
@@ -529,7 +533,7 @@
       "title": "Stop Opening With \"How Was Your Weekend?\"",
       "publishedAt": "2026-12-26T12:03:18Z",
       "thumbnail": "thumbs/RRq5re1UhKk.jpg",
-      "views": 139,
+      "views": 142,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 40
@@ -539,7 +543,7 @@
       "title": "Her Group Chat Said \"He Seems Nice.\" That Means Skip",
       "publishedAt": "2026-12-25T17:08:51Z",
       "thumbnail": "thumbs/GKeFOzWKHms.jpg",
-      "views": 189,
+      "views": 186,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 36
@@ -549,7 +553,7 @@
       "title": "Your Hinge Prompt Describes a Golden Retriever",
       "publishedAt": "2026-12-24T17:10:33Z",
       "thumbnail": "thumbs/xxzPCL-L7p0.jpg",
-      "views": 228,
+      "views": 229,
       "likes": 2,
       "comments": 0,
       "durationSeconds": 33
@@ -559,7 +563,7 @@
       "title": "The Funny Friend. The Doctor. Why She Casts You Early",
       "publishedAt": "2026-12-24T12:02:31Z",
       "thumbnail": "thumbs/PTKCygQKm7k.jpg",
-      "views": 532,
+      "views": 533,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 33
@@ -569,7 +573,7 @@
       "title": "\"Where Are You Really From?\" How to Answer It on a Date",
       "publishedAt": "2026-12-23T17:13:24Z",
       "thumbnail": "thumbs/Qg04rREpVA0.jpg",
-      "views": 130,
+      "views": 133,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 35
@@ -579,7 +583,7 @@
       "title": "he spun his wheels with dating for 5 years. this is what we fixed first",
       "publishedAt": "2026-12-23T16:00:16Z",
       "thumbnail": "thumbs/EfzHXvrvbZg.jpg",
-      "views": 471,
+      "views": 472,
       "likes": 3,
       "comments": 5,
       "durationSeconds": 575
@@ -589,7 +593,7 @@
       "title": "Quit After 2 Rejections? Write This Document First",
       "publishedAt": "2026-12-23T12:04:48Z",
       "thumbnail": "thumbs/PvWg75sS3bk.jpg",
-      "views": 121,
+      "views": 122,
       "likes": 0,
       "comments": 0,
       "durationSeconds": 29
@@ -599,7 +603,7 @@
       "title": "5'5\" Indian Engineer. She Asked If He Was a Model",
       "publishedAt": "2026-12-22T17:08:02Z",
       "thumbnail": "thumbs/QPPcaNXhQpo.jpg",
-      "views": 332,
+      "views": 335,
       "likes": 1,
       "comments": 0,
       "durationSeconds": 29
@@ -609,7 +613,7 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1598,
+      "views": 1604,
       "likes": 12,
       "comments": 17,
       "durationSeconds": 466
@@ -640,7 +644,7 @@
     "title": "i still remember how women used to look at me",
     "publishedAt": "2026-12-28T16:00:12Z",
     "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-    "views": 1369,
+    "views": 1585,
     "likes": 8,
     "comments": 1,
     "durationSeconds": 357
@@ -651,7 +655,7 @@
       "title": "i was the \"smart indian guy\" who chose to stay single. here's the truth",
       "publishedAt": "2026-11-30T16:05:39Z",
       "thumbnail": "thumbs/vPKCmqNqEZM.jpg",
-      "views": 6888,
+      "views": 6903,
       "likes": 51,
       "comments": 29,
       "durationSeconds": 609
@@ -691,7 +695,7 @@
       "title": "I Was A 30 Year Old Virgin. What I Wish I Knew.",
       "publishedAt": "2025-03-20T18:02:22Z",
       "thumbnail": "thumbs/By4OGcBsOYc.jpg",
-      "views": 1775,
+      "views": 1777,
       "likes": 19,
       "comments": 28,
       "durationSeconds": 1349
@@ -741,10 +745,20 @@
       "title": "to every man in his 20s or 30s who's never had a girlfriend",
       "publishedAt": "2026-12-22T16:00:05Z",
       "thumbnail": "thumbs/t-LRK3acKS8.jpg",
-      "views": 1598,
+      "views": 1604,
       "likes": 12,
       "comments": 17,
       "durationSeconds": 466
+    },
+    {
+      "id": "WG4NtC2EbKQ",
+      "title": "i still remember how women used to look at me",
+      "publishedAt": "2026-12-28T16:00:12Z",
+      "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
+      "views": 1585,
+      "likes": 8,
+      "comments": 1,
+      "durationSeconds": 357
     },
     {
       "id": "nztIZ0n7530",
@@ -811,7 +825,7 @@
       "title": "Brown & Asian men never get matches (change ONE word) #shorts",
       "publishedAt": "2026-11-09T16:05:55Z",
       "thumbnail": "thumbs/5PVNprZlkvc.jpg",
-      "views": 1377,
+      "views": 1378,
       "likes": 10,
       "comments": 9,
       "durationSeconds": 58
@@ -825,16 +839,6 @@
       "likes": 10,
       "comments": 1,
       "durationSeconds": 16
-    },
-    {
-      "id": "WG4NtC2EbKQ",
-      "title": "i still remember how women used to look at me",
-      "publishedAt": "2026-12-28T16:00:12Z",
-      "thumbnail": "thumbs/WG4NtC2EbKQ.jpg",
-      "views": 1369,
-      "likes": 8,
-      "comments": 1,
-      "durationSeconds": 357
     },
     {
       "id": "ykzC5Eczksw",
